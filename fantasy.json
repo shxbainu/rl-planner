@@ -71,7 +71,7 @@
    "points": null,
    "proj": 18.8,
    "slot": "QB",
-   "status": "",
+   "status": "O",
    "team": "SF"
   },
   {
@@ -101,7 +101,7 @@
    "points": null,
    "proj": 14.9,
    "slot": "WR",
-   "status": "",
+   "status": "Q",
    "team": "SF"
   },
   {
@@ -166,14 +166,14 @@
   {
    "by": "Claude",
    "kind": "start/sit",
-   "text": "Keep Jonah Coleman at FLEX over Ollie Gordon II, and set the holiday slots before Thu 1 PM",
-   "why": "Coleman (16.0 @ PIT) had 24 carries for 111 yards and 3 TDs in Week 11; Gordon (14.0 vs NYJ) had 11 carries. ESPN lists both healthy and there are no Week 12 byes. Three starters lock early: Gibbs Thu 1 PM vs CHI, Moore Thu 8:20 PM vs KC, Coleman Fri 3 PM @ PIT. Gordon and Tyson play Sun 1 PM, so if Coleman pops up on DEN's injury report you can still swap him out before Fri 3 PM."
+   "text": "Bench Brock Purdy (OUT, ankle) and start Fernando Mendoza at QB before 4:25 PM",
+   "why": "ESPN injuries list Purdy Out (ankle, return Dec 6) and Shanahan named Mac Jones Sunday's starter, so Purdy scores 0. Mendoza (16.1 @ CLE, Sun 8:20 PM) projects above Bryce Young (14.2 @ TB, Mon 8:15 PM), and he threw 3 TDs last week. Purdy's slot locks at 4:25 PM with SEA @ SF, so make the swap before then."
   },
   {
    "by": "Claude",
-   "kind": "waiver",
-   "text": "I disagree with 'no waiver move': drop Rachaad White and check waivers for a WR",
-   "why": "White projects 1.7 at ARI and only returned two kickoffs Monday (48 yards). Your only WRs are Evans, Moore and Tyson, while the bench holds 3 QBs (Purdy, Mendoza, Young) and 2 D/STs. The roster also shows 15 players after Shrader was dropped, so check ESPN's 'Pending Moves 1' first: if it's a claim it may already fill the open spot. Waiver order is 10 of 12."
+   "kind": "start/sit",
+   "text": "Update to Muse's Evans move: Evans is now Questionable (Achilles), but still start him over Jordyn Tyson",
+   "why": "ESPN lists Evans Q (Achilles) as of Sunday morning, with Schefter reporting he's expected to play vs SEA (4:25 PM). Tyson (10.4 @ CIN) locks at 1 PM, before 49ers inactives come out around 2:55 PM. After 1 PM there's no WR left to swap in, so this is a bet on Schefter's report. With Mac Jones at QB, expect a little less from Evans and Kittle than their 14.9 and 13.0 projections."
   },
   {
    "by": "Muse",
