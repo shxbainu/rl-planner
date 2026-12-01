@@ -1,406 +1,298 @@
 {
- "assignments": [
-  {
-   "assigned": "2026-11-12",
-   "class": "Latin",
-   "details": "Practice Subjunctive Form; no assessment Thu Nov 12; VQ 41 is NOT on Nov 12",
-   "due": "2026-11-12",
-   "title": "Worksheet: Identifying English sentences",
-   "type": "homework"
+  "assignments": [
+    {
+      "assigned": "2026-11-17",
+      "class": "Arts",
+      "details": "In-class exercise during the week of Nov 30, exact day TBD; three-paragraph essay about an unseen building, on paper, open notes; bring notes and review Sep/Oct/Nov class notes and slides; 12 pts (3 criteria x 4 pts)",
+      "due": "2026-11-30",
+      "title": "Architecture Midyear Writing Exercise",
+      "type": "essay"
+    },
+    {
+      "assigned": "2026-11-30",
+      "class": "Latin",
+      "details": "Complete Handout Review 12 (In-Class); Ut Clause Practice. Sentences Ex. A #1-10 (except 2, 9) DROPPED after 3rd consecutive night absent from the Latin syllabus (Nov 28, 29, 30); Find for 'Ex. A' and '282' returns 0 hits in the syllabus doc.",
+      "due": "2026-11-30",
+      "title": "Review 12 (In-Class); Ut Clause Practice",
+      "type": "homework"
+    },
+    {
+      "assigned": "2026-11-30",
+      "class": "French",
+      "details": "Exercices 2, 3 p.148 (D'Accord 1); Feuille d'exercices (no page number given); due 7:30 AM per Topics; bring to class, do not submit. Page corrected from p.118 (Nov 29 read) to p.148 (Nov 30 read — page clearly says p.148 in topic text and assignment detail).",
+      "due": "2026-12-01",
+      "title": "Unité 3B Assignment 1 — Ex. 2-3 p.118 + worksheet",
+      "type": "homework"
+    },
+    {
+      "assigned": "2026-12-01",
+      "class": "Latin",
+      "details": "Dec 1 syllabus row now reads only 'Ut Clause Practice | Complete Handout' — p.282 Ex. C All and 'Study for the quiz' no longer appear on the row (removed). No dated subjunctive quiz entry anywhere (Assignment Center, calendar Dec 1/Dec 2); the Dec 7 Test covers subjunctive use.",
+      "due": "2026-12-01",
+      "title": "Ut Clause Practice — Complete Handout",
+      "type": "quiz"
+    },
+    {
+      "assigned": "2026-12-02",
+      "class": "Arts",
+      "details": "3:00 PM, 30 pts",
+      "due": "2026-12-02",
+      "title": "Color Remix of Mythical Print",
+      "type": "project"
+    },
+    {
+      "assigned": "2026-12-02",
+      "class": "English",
+      "details": "1:05 PM, 100 pts",
+      "due": "2026-12-02",
+      "title": "Essay 2",
+      "type": "essay"
+    },
+    {
+      "assigned": "2026-11-30",
+      "class": "English",
+      "details": "Minimum 800 words, MLA format with a Works Cited (Beam email Mon Nov 30, 9:21 AM, Google Classroom 'New assignment: Odyssey Final Essay'). May be the same as Essay 2 due Dec 2, 1:05 PM (100 pts) — verify with Mr. Beam; listed separately until confirmed. NOT in the portal Assignment Center (Classroom only).",
+      "due": "2026-12-02",
+      "title": "Odyssey Final Essay",
+      "type": "essay"
+    },
+    {
+      "assigned": "2026-12-02",
+      "class": "Latin",
+      "details": "Cum Clause & Ind. Question; p.274 Ex. C #1-5; p.286 Ex. B #1, 3, 5, 8, 10 (#10 back per Nov 29 read; Nov 27-28 reads showed only #1, 3, 5, 8)",
+      "due": "2026-12-02",
+      "title": "Cum Clause & Ind. Question: p.274 Ex. C #1-5; p.286 Ex. B #1, 3, 5, 8",
+      "type": "homework"
+    },
+    {
+      "assigned": "2026-12-03",
+      "class": "English",
+      "details": "Graded assessment",
+      "due": "2026-12-03",
+      "title": "AWWW 5",
+      "type": "quiz"
+    },
+    {
+      "assigned": "2026-12-01",
+      "class": "French",
+      "details": "Feuille d'exercices (no page number given); assigned in class Dec 1, due next class",
+      "due": "2026-12-03",
+      "title": "Unité 3B Assignment 2 — worksheet",
+      "type": "homework"
+    },
+    {
+      "assigned": "2026-12-03",
+      "class": "Latin",
+      "details": "Cum Clause & Ind. Question; p.274 Ex. C #1-5; p.286 Ex. B #4, 9",
+      "due": "2026-12-03",
+      "title": "Cum Clause & Ind. Question: p.274 Ex. C #1-5; p.286 Ex. B #1, 3, 5, 8",
+      "type": "homework"
+    },
+    {
+      "assigned": "2026-12-03",
+      "class": "Latin",
+      "details": "Study for Vocabulary Quiz",
+      "due": "2026-12-03",
+      "title": "Vocabulary Quiz 49",
+      "type": "quiz"
+    },
+    {
+      "assigned": "2026-11-24",
+      "class": "Arts",
+      "details": "11:00 AM, 40 pts; submit an edition of 3 to 5 matching black and white prints of your mythical creature; first seen in the Assignment Center Tue Nov 24",
+      "due": "2026-12-04",
+      "title": "Mythical Creature Linocut: Edition of Prints",
+      "type": "project"
+    },
+    {
+      "assigned": "2026-12-03",
+      "class": "French",
+      "details": "Quiz in class on vocabulaire 3B, numéros 3B1, verb aller, futur proche. Coverage expanded per Nov 30 read (aller + futur proche added).",
+      "due": "2026-12-04",
+      "title": "Quiz: Vocabulaire 3B et numéros 3B1",
+      "type": "quiz"
+    },
+    {
+      "assigned": "2026-12-03",
+      "class": "French",
+      "details": "Étudiez pour le quiz demain sur le vocabulaire 3B, les numéros 3B1, le verbe aller, le futur proche; assigned in class Dec 3, due next class.",
+      "due": "2026-12-04",
+      "title": "Unité 3B Assignment 3 — study for quiz (vocab 3B + numbers 3B1)",
+      "type": "homework"
+    },
+    {
+      "assigned": "2026-12-07",
+      "class": "English",
+      "details": "Odyssey Universe Reading (Dec 7-8); Circe passages: focus on Ch. 1, 14-17, 21, 22 (Beam email Tue Nov 24, 6:14 PM). DATE UNVERIFIED: syllabus shows Writing Clinic Dec 7-8 and no Odyssey reading listed; Unit 2 topic search for 'Universe' found nothing.",
+      "due": "2026-12-07",
+      "title": "Odyssey Universe Reading",
+      "type": "reading"
+    },
+    {
+      "assigned": "2026-12-07",
+      "class": "Forces",
+      "details": "12:20 PM, 100 pts",
+      "due": "2026-12-07",
+      "title": "Oral Presentation",
+      "type": "project"
+    },
+    {
+      "assigned": "2026-11-30",
+      "class": "Forces",
+      "details": "Indo-Pacific Art: Works Cited, due Dec 7 (Dromgoole email Mon Nov 30, 12:50 PM). Also new FGC research-skills material Nov 30 (Gale Resources, Google Scholar, JSTOR) with no deadline; JSTOR material says sign up for a Boston Public Library e-card to sign in.",
+      "due": "2026-12-07",
+      "title": "Works Cited (Indo-Pacific Art)",
+      "type": "homework"
+    },
+    {
+      "assigned": "2026-12-04",
+      "class": "French",
+      "details": "Exercices 1, 2, 3 p.122 (D'Accord 1); Feuille d'exercices; assigned in class Dec 4, due next class. SUPERSEDES the 4:11 PM read (old A4: worksheet + Ex. 1-3 p.134)",
+      "due": "2026-12-07",
+      "title": "Unité 3B Assignment 4 — Ex. 1-3 p.122 + worksheet",
+      "type": "homework"
+    },
+    {
+      "assigned": "2026-11-10",
+      "class": "Latin",
+      "details": "10:15 AM per Assignment Center tonight (baseline/syllabus said 8:30 AM — TIME DISCREPANCY, verify); 100 pts; Test: Vocabulary: Lexical Meaning, Form Review, Sentences, Use of the subjunctive.",
+      "due": "2026-12-07",
+      "title": "Test",
+      "type": "test"
+    },
+    {
+      "assigned": "2026-12-08",
+      "class": "Forces",
+      "details": "2:00 PM, 100 pts",
+      "due": "2026-12-08",
+      "title": "Oral Presentation",
+      "type": "project"
+    },
+    {
+      "assigned": "2026-12-07",
+      "class": "French",
+      "details": "Feuille d'exercices (no page number given); assigned in class Dec 7, due next class. Topic renumbers this 'Assignment 1' (likely a teacher copy/paste quirk); same due date/content as the old A5",
+      "due": "2026-12-08",
+      "title": "Unité 3B Assignment 1 (renumbered) — worksheet",
+      "type": "homework"
+    },
+    {
+      "assigned": "2026-12-08",
+      "class": "MSI",
+      "details": "Project Due",
+      "due": "2026-12-08",
+      "title": "Project",
+      "type": "project"
+    },
+    {
+      "assigned": "2026-12-09",
+      "class": "Arts",
+      "details": "3:00 PM, 50 pts",
+      "due": "2026-12-09",
+      "title": "Self-Assessment of Linocut Project",
+      "type": "project"
+    },
+    {
+      "assigned": "2026-12-09",
+      "class": "English",
+      "details": "Graded assessment; last day of MP2",
+      "due": "2026-12-09",
+      "title": "AWWW 6",
+      "type": "quiz"
+    },
+    {
+      "assigned": "2026-12-08",
+      "class": "French",
+      "details": "Feuille d'exercices sur 3B2 (no page number given); assigned in class Dec 8, due next class. Topic renumbers this 'Assignment 2' (likely a teacher copy/paste quirk). Nov 30 read: worksheet on vocabulaire 3B2, numéros 3B2.",
+      "due": "2026-12-10",
+      "title": "Unité 3B Assignment 2 (renumbered) — worksheet on 3B2",
+      "type": "homework"
+    }
+  ],
+  "days": {
+    "2026-11-30": "A",
+    "2026-12-01": "H",
+    "2026-12-02": "F",
+    "2026-12-03": "D",
+    "2026-12-04": "C",
+    "2026-12-07": "A",
+    "2026-12-08": "H",
+    "2026-12-09": "F",
+    "2026-12-10": "D",
+    "2026-12-11": "C"
   },
-  {
-   "assigned": "2026-11-12",
-   "class": "English",
-   "details": "Odyssey XVIII.1-320, 457-end; RQ3 graded",
-   "due": "2026-11-12",
-   "title": "Odyssey XVIII + Reading Quiz 3",
-   "type": "quiz"
+  "notes": [
+    "School Gmail CHECKED Mon Nov 30, 8:14-8:20 PM EST (browser task, read-only, inbox already signed in as brian.yao@roxburylatin.org, no approval needed). 13 new messages since Sun Nov 29, 4:28 PM. No new Google security alert (only the known Mon Nov 16, 8:41 AM 'New sign-in on Mac OS' one). Searches: 'Winter Musical' and 'audition' each returned 1 result (Erin Sutton email below); 'Subjunctive', 'mid-year exam', 'exam schedule' returned no messages.",
+    "NEW FROM GMAIL — Odyssey Final Essay due Wed Dec 2 (Beam email Mon Nov 30, 9:21 AM, Google Classroom 'New assignment'): minimum 800 words, MLA format with a Works Cited. Added as its own English essay item; may be the same as Essay 2 due Dec 2, 1:05 PM (100 pts) — verify with Mr. Beam. NOT in the portal Assignment Center (Classroom only).",
+    "NEW FROM GMAIL — FGC Works Cited (Indo-Pacific Art) due Mon Dec 7 (Dromgoole email Mon Nov 30, 12:50 PM). Added as a Forces homework item. Also new FGC research-skills material Nov 30 (Gale Resources, Google Scholar, JSTOR) with no deadline; JSTOR material says sign up for a BPL e-card to sign in.",
+    "NEW FROM GMAIL (dated notes): Wed Dec 2, right after school: first Chess Club meeting, Ms. Delaney's room (Paul Tompros, Sun Nov 29, 8:31 PM) — do not skip athletic practice to attend. Mon Dec 7, 3:00-4:30 PM: Roxbury Latin / German Centre visit, 15 volunteers needed to make Christmas/Holiday ornaments with German Centre guests (Jim Ryan, Mon Nov 30, 5:00 AM). Fall Athletic Survey responses collected until Wed Dec 2 (Tony Teixeira, Mon Nov 30, 11:28 AM). Winter Musical is 'Little Shop of Horrors'; Build/Run Crew sign-up form due by end of the academic day Wed Dec 9, most boys work about one evening per week (Erin Sutton, Mon Nov 30, 12:42 PM). Sports bag: mom dropped it off, pick it up (Carolyn Powell + Jenny Chen, Mon Nov 30, 11:52 AM). Architecture in-class writing exercise this week — review the assignment description, open your notes (Ken Hiatt, Mon Nov 30, 3:47 PM).",
+    "Nightly recheck Mon Nov 30, 3:59-4:10 PM EST (browser task, read-only, signed in as Brian.yao@roxburylatin.org via saved Google login; no password asked or entered). All 8 classes rechecked, all sources incl. Assignment Center Active/Past, November + December Calendars (List view), linked syllabus Google Docs, French Topics. NO new graded items. Assignment Center still 7 Active / 70 Past, total 77, 0 Missing, 0 Overdue; same 7 Active items. No new bulletin posts (newest anywhere still Arts Nov 17). Day letters confirmed (Mon Nov 30 A through Fri Dec 11 C-Special Review Day, late start homeroom 9:00 AM).",
+    "LATIN DROPS: Sentences Ex. A #1-10 (except 2, 9) DROPPED after 3rd consecutive night absent (Nov 28, 29, 30); Find for 'Ex. A' and '282' returns 0 hits in the syllabus doc. p.282 Ex. C All and 'Study for the quiz' GONE from the Dec 1 row (now only 'Ut Clause Practice | Complete Handout'); the dated Subjunctive Quiz item is DROPPED — no dated quiz entry anywhere (Assignment Center, calendar Dec 1/Dec 2). Dec 1 homework is now 'Ut Clause Practice — Complete Handout'. The Dec 7 Test covers subjunctive use.",
+    "FRENCH CORRECTION: Assignment 1 is Ex. 2, 3 p.148 (D'Accord 1), NOT p.118 — page clearly says p.148 in topic text and assignment detail (Nov 29 read said p.118). Quiz Fri Dec 4 coverage expanded: vocabulaire 3B, numéros 3B1, verb aller, futur proche. Renumbered Assignment 2 (Dec 10) covers vocabulaire 3B2 + numéros 3B2. Rest of Unité 3B unchanged from the Nov 29 rewrite.",
+    "LATIN TEST TIME DISCREPANCY: Assignment Center tonight lists the Dec 7 Latin Test at 10:15 AM; baseline/syllabus said 8:30 AM (A-block Latin is 8:30-9:15). Verify which time is right — flagged, not resolved.",
+    "MID-YEAR EXAM SCHEDULE NOT released in detail as of 4:10 PM Mon Nov 30: calendar shows only generic all-day 'Mid-Year Exams' blocks Dec 14-18, no per-subject dates/times anywhere (portal calendar, syllabi, Assignment Center). The per-subject splits on the live planner (v29: Latin+English Dec 14, MSI+French Dec 15, Arts+FGC Dec 16) are NOT confirmed by tonight's portal read — verify when the schedule is released.",
+    "ENGLISH CORRECTION: 'Odyssey Universe Reading Dec 7-8' NOT found in the portal — syllabus shows Writing Clinic Dec 7-8; Unit 2 topic search for 'Universe' found nothing. The reading itself is real (Beam email Nov 24; Circe Ch. 1, 14-17, 21, 22) but its Dec 7 date is unverified; kept in the list flagged.",
+    "AWWW 5 is Thu Dec 3 — 3 days away tonight, reminder triggers. AWWW 6 is Wed Dec 9 (3 days before = Sun Dec 6).",
+    "Glee and Health bulletin boards still blank (twenty-second consecutive portal check).",
+    "Homework v35 built Mon Nov 30 morning (data verified Sun Nov 29 sweep) but NOT pushed — the midday push was blocked on a Crosswalk read approval; live site still serves v29. Next portal recheck Mon Nov 30, 4:00 PM.",
+    "Weekly sweep Sun Nov 29, 4:47-4:59 PM EST (browser task, read-only, signed in as Brian.yao@roxburylatin.org via existing session; no password asked or entered). Assignment Center still 7 Active / 70 Past, total 77, 0 Missing, 0 Overdue; same 7 Active items. My Day 0 due / 0 assigned today (Sunday, school off). No new bulletin posts (newest anywhere still Arts Nov 17). Day letters confirmed (Mon Nov 30 A through Fri Dec 11 C-Special Review Day, late start homeroom 9:00 AM).",
+    "FRENCH UNITÉ 3B REWRITTEN between the 4:11 PM nightly check and this ~4:50 PM sweep: the 7-assignment + 2-quiz plan (A1-A7, quizzes Dec 7 and Dec 11) is replaced by a new plan - A1 Dec 1 Ex. 2-3 p.118 + worksheet; A2 Dec 3 worksheet; A3 Dec 4 study for quiz; NEW QUIZ Fri Dec 4 (vocabulaire 3B + numéros 3B1); A4 Dec 7 Ex. 1-3 p.122 + worksheet; renumbered 'Assignment 1' Dec 8 worksheet; renumbered 'Assignment 2' Dec 10 worksheet on 3B2; Dec 10-11 Révision générale pour le midyear, no assignments. Dec 7 and Dec 11 quizzes GONE. Topic now covers Présentation 3B1 (numbers 61-1,000,000) and 3B2 (prépositions et pronoms disjoints). RE-VERIFY at the next check - the topic changed within the hour.",
+    "LATIN: VQ 49 (Thu Dec 3) re-confirmed (already in v34; the sweep report called it new, but it was added Nov 26). Nov 30 row STILL shows only 'Complete Handout Review 12 (In-Class)' - Sentences Ex. A #1-10 (except 2, 9) not seen for a second consecutive night; kept, verify next check. Dec 1 homework p.282 Ex. C All (#1=veniamus) + 'Study for the quiz' re-confirmed; quiz date/subject still unconfirmed.",
+    "NEW calendar item: Wreath Laying Ceremony at Fairview Cemetery, Sat Dec 5, 10:00 AM-1:00 PM.",
+    "Holiday Concert Fri Dec 18, 7:00 PM venue CONFIRMED Rousmaniere Hall tonight (same as the 4:11 PM read; Nov 27 read said Smith Theater).",
+    "Portal recheck Sun Nov 29, 3:58-4:11 PM EST (browser task, read-only, signed in as Brian.yao@roxburylatin.org via saved Google login; a password prompt appeared at Google sign-in, filled via the saved login, no password typed or seen). Assignment Center still 7 Active / 70 Past, total 77, 0 Missing, 0 Overdue; same 7 Active items. My Day 0 due / 0 assigned today (Sunday, school off). No new bulletin posts (newest anywhere still Arts Nov 17). No new calendar items Nov 29-Dec 18.",
+    "NEW: French Unité 3B (Les prépositions) (Semaines 15-16), Nov 30-Dec 11, now on the Topics page. 7 assignments (due next class) plus 2 quizzes added: Quiz Mon Dec 7 (prépositions avec les pays et les continents) and Quiz Fri Dec 11 (vocabulaire et grammaire de l'Unité 3B). Semaine 13 & 14 unchanged, ends at Thanksgiving Break.",
+    "VQ 46 DROPPED: third consecutive night absent from the Latin syllabus (Nov 27, 28, 29) - Dec 2 Vocabulary column blank again tonight; no Assignment Center entry. Dropped per the French 'Présentez-vous!' precedent.",
+    "Latin Dec 2 homework: p.286 Ex. B #1, 3, 5, 8, 10 - #10 is back (Nov 27-28 reads showed only #1, 3, 5, 8; Nov 26 had #10). Latin Dec 3 homework now reads p.286 Ex. B #4, 9 (with p.274 Ex. C #1-5). Latin Nov 30 row tonight shows only 'Complete Handout Review 12 (In-Class)'; Sentences Ex. A #1-10 (except 2, 9) NOT seen on the Nov 30 row (first night; kept, verify next check); p.282 Ex. C All appears on the Dec 1 row instead.",
+    "School Gmail CHECKED Sun Nov 29, 4:11-4:28 PM EST (browser task, read-only, inbox already signed in as brian.yao@roxburylatin.org, no approval needed). Only 1 new message since Fri Nov 27: George Matthews, Sat Nov 28, 8:38 AM, 'Winsor Semi-Formal Invitation' - follow-up to the Nov 17 invite; Semi-Formal Sat Dec 5, 7:00-9:00 PM, Dining Room at Winsor, $15, pre-register by Tue Dec 1 (registration link in the email), no outside guests, no date needed. No new Google security alert (only the known Mon Nov 16, 8:41 AM 'New sign-in on Mac OS' one). Gmail searches found no matches for 'Winter Musical', 'audition', 'Subjunctive', or 'mid-year exam'.",
+    "NEW calendar items (Dec calendar, List view): Latonics Rehearsal 5:30-6:45 PM, Evans Choral Room - Tue Dec 1, Thu Dec 3, Tue Dec 8, Thu Dec 10; SAT Sat Dec 5 (all day); ACT Sat Dec 12 (all day); Waynflete Debate & Speech Tournament Sun Dec 6. Winter Break Dec 22-31 (begins Sat Dec 19).",
+    "Holiday Concert Fri Dec 18, 7:00 PM venue FLIPPED AGAIN: calendar tonight lists Rousmaniere Hall (Nov 27 read said Smith Theater; earlier notes said Rousmaniere Hall). Venue uncertain - flag may be outdated, verify closer to the date.",
+    "Glee Topics: 'Latonics Auditions' topic lists sheet music/audio for 'Brown-Eyed Girl' (Tuesday's preliminary audition) and 'The Minstrel Boy' (Wednesday's callbacks), plus a Google Classroom link for an optional solo or VP submission; no dates shown in the topic itself. Latonics Auditions dates still undated in portal.",
+    "Portal quirk: the Latin class page's own 'Active' Assignments tab shows 'no assignments to display' even though the Assignment Center lists the Dec 7 Test - the per-class Future view does show it, so this is a display quirk, not a missing assignment.",
+    "FGC syllabus (MP2 tab) re-confirmed: Oral Presentation-work Nov 30-Dec 4 (Dec 2 'Drop'; Dec 1 note that Mrs. Dromgoole will observe Ms. Armstrong); Oral Presentations in class Dec 7 and Dec 8; Dec 9 'Drop, Last Day of MP 2'; Review Days Dec 10-11; Midyear Exams Dec 14-18.",
+    "School Gmail checked Thu Nov 26, 4:09-6:32 PM EST (browser task, read-only, inbox loaded as brian.yao@roxburylatin.org, no approval needed). Only 1 new message since Tue Nov 24, 4:30 PM: Michael Beam, Tue Nov 24, 6:14 PM, 'Odyssey Readings' - advice on the English 9 reading over break (read the excerpts; for the Circe passages focus on Ch. 1, 14-17, 21, 22); no dated deadline. No messages at all Wed Nov 25 or Thu Nov 26. No new Google security alert (only the known Mon Nov 16, 8:41 AM 'New sign-in on Mac OS' one). No Gmail matches for 'Winter Musical', 'audition', 'Subjunctive', or 'mid-year exam'",
+    "Portal recheck Thu Nov 26, 3:58-4:08 PM EST (browser task, read-only, signed in as Brian.yao@roxburylatin.org via saved Google login; no credential prompt, no blocks). NOTHING NEW OR CHANGED vs. Wed Nov 25. Assignment Center still 7 Active / 70 Past, total 77, 0 Missing, 0 Overdue; same 7 Active items. My Day 0 due / 0 assigned today (Thanksgiving, school off Nov 25-27)",
+    "Latin Subjunctive Quiz date STILL unconfirmed: syllabus Dec 1 row says only 'Study for the quiz'; no Assignment Center entry and no Latin quiz entry on the Dec 2 calendar either; most likely Dec 2 (next Latin class) but that is inference, not stated - Dec 1 date kept from prior baseline, may be outdated. November calendar shows a completed 'Test - Latin Subjunctive' on Nov 18, a separate earlier test",
+    "Portal recheck Wed Nov 25, 3:58-4:08 PM EST (browser task, read-only, signed in as Brian.yao@roxburylatin.org via saved Google login; no credential prompt, no blocks). NOTHING NEW OR CHANGED vs. Tue Nov 24, 4:23 PM EST. Assignment Center still 7 Active / 70 Past, total 77, 0 Missing, 0 Overdue; same 7 Active items",
+    "French Unité 3B (Semaines 15-16) now posted: Les prépositions, Nov 30-Dec 11; assignments due next class; quizzes Mon Dec 7 and Fri Dec 11",
+    "MSI Project Due Tue Dec 8: the linked Catapult project description doc contains NO due date (search for 'December 8' returned 0 results), so Dec 8 rests on the syllabus alone; still no portal entry",
+    "Winter Musical auditions (calendar, Smith Theater): Mon Dec 7, 5:30-7:30 PM; Tue Dec 8, 3:30-5:30 PM; Wed Dec 9, 2:30-4:30 PM; callbacks Thu Dec 10, 5:30-8:30 PM",
+    "Arts Color Remix (Dec 2): three options — (1) print in different color(s), submit two; (2) draw into white spaces; (3) combine/collage multiple extra prints",
+    "Fall Athletic Survey (Tony Teixeira, Mon Nov 23, 1:43 PM): anonymous questionnaire about the fall team experience; open until back from break, do over the next few days if possible (no firm due date)",
+    "Glee and Health bulletin boards still blank (twentieth consecutive portal check); homework posted only there could not be checked",
+    "English Fri Nov 6, Nov 13, Nov 20 and Fri Dec 4 syllabus rows still blank",
+    "Ohm's Law Worksheet has no portal assignment entry (appears only as homework due Thu Nov 5 in the MSI syllabus)",
+    "MSI Project Due Tue Dec 8 has no portal assignment entry (syllabus/Topics only)",
+    "Latin syllabus has no Nov 20 row; no Dec 8 row is explained (Dec 8 is an H day, Latin is an A-block class); Dec 9/10/11 weekday labels are off by one (doc quirk, dates match calendar)",
+    "AWWW 5 (Dec 3) and AWWW 6 (Dec 9) have no portal Assignment Center entry",
+    "C.L.A.S.S. not on the November or December calendar, unverified",
+    "French 'Présentez-vous!' removed after a third consecutive night not found in the portal and 0 Assignment Center search results",
+    "English RQ3/RQ4: Assignment Center has TWO graded RQ3 entries (Nov 13, 13 pts; Nov 19, 20 pts) and no RQ4; syllabus says RQ3 Nov 12, RQ4 Nov 19 — confirm with Mr. Beam",
+    "Sat Dec 5, 7:00-9:00 PM: Winsor Semi-Formal, Dining Room at Winsor, $15 tickets; pre-register by Tue Dec 1 (link in the George Matthews email Sat Nov 28, 8:38 AM); no outside guests; no date needed",
+    "Architecture: Dec 2 in-class writing (open notes), homework is to review for it; Dec 9 in-class exercise, no HW",
+    "Hall Smith Scholar Series on AI Tue Dec 8, 8:30-9:15 AM (Dan Rea '05, 'Day of AI'); Hall Pre-Exam Wed Dec 9, 8:30-8:50 AM; Holiday Concert Fri Dec 18, 7:00 PM - venue flipped between Rousmaniere Hall and Smith Theater across recent reads, uncertain",
+    "English/MSI syllabi place 'End of Second Marking Period' after the Dec 10-11 Review Day rows; calendar says Dec 9 is the last day of MP2 (calendar authoritative)",
+    "FGC gives pop open-note quizzes at least once a week (per syllabus)",
+    "French: do NOT do the Source Audio Vocabulaire 3B exercise — M. Diop corrected it Mon Nov 23, 4:35 PM: the audio has the wrong names of the people for the exercise",
+    "Forces: new material posted Mon Nov 23, 1:01 PM — 'Indo-Pacific aesthetic culture - potential topics'; peruse the links before completing the topic preference form (no deadline stated in the email)",
+    "Mon Nov 30: Chess class 6:00-7:30 PM EST on Zoom with Dean of Chess; Center Fork Trick homework (message answers in ChessKid to 'deanofchess') due before the Nov 30 class. Dean recommends a tournament Sat Dec 19, 2026, 9:00 AM, The Pingry School, Basking Ridge, NJ (register: https://diplomatchess.com/products/basking-ridge-swiss-12-19-26)",
+    "Mon Nov 30: Mid-year exam schedule released. Fri Dec 11 late start (homeroom 9:00 AM). Mon Jan 4: NO school; Winter Term begins Tue Jan 5 (chess class still on Mon Jan 4 evening). Mon Jan 18: MLK Day, no school.",
+    "Dec 7 calendar also lists Junior Chorus, Junior VEX, 'No Lower Team Practices', Class IV visit to The German Centre 3:15 PM, College Money Method Webinar 7:00 PM (non-homework; not verified as new since Nov 24)",
+    "English: no syllabus Google Doc is linked from the bulletin board or Topics, so the 'Fri syllabus rows blank' gap could not be re-verified from a doc; no new English items appeared anywhere",
+    "AWWW 5 (Dec 3) and AWWW 6 (Dec 9) appear on neither the Assignment Center nor the December calendar List view",
+    "Dec 9 (F-20) class times are shifted: Arts 8:55, Health 10:35, Latin 11:25, English 12:45, MSI 1:35; Pre-Exam Hall Wed Dec 9, 8:30-8:50 AM, Smith Theater",
+    "Holiday Concert Fri Dec 18, 7:00 PM, Rousmaniere Hall (Dec calendar tonight; Nov 27 read said Smith Theater - venue has flipped twice, verify closer to the date); SAT Sat Dec 5; ACT Sat Dec 12"
+  ],
+  "off": {
+    "2026-11-25": "Thanksgiving Holiday",
+    "2026-11-26": "Thanksgiving Holiday",
+    "2026-11-27": "Thanksgiving Holiday"
   },
-  {
-   "assigned": "2026-11-12",
-   "class": "Forces",
-   "details": "p.823-828",
-   "due": "2026-11-12",
-   "title": "Reading: Rebellion of 1857 (India)",
-   "type": "reading"
+  "source": "Muse, Blackbaud portal check 2026-11-30 4:10 PM EST + school Gmail check 2026-11-30 8:20 PM EST",
+  "special": {
+    "2026-12-09": "F-20 special schedule, times differ",
+    "2026-12-10": "D-Special Review Day, times differ",
+    "2026-12-11": "C-Special Review Day, times differ"
   },
-  {
-   "assigned": "2026-11-12",
-   "class": "French",
-   "details": "Possessive adjectives exercises, due Fri Nov 13",
-   "due": "2026-11-13",
-   "title": "Ex. 1, 2, 3 p.134",
-   "type": "homework"
-  },
-  {
-   "assigned": "2026-11-13",
-   "class": "Forces",
-   "details": "10:10 AM, 100 pts",
-   "due": "2026-11-13",
-   "title": "Forces Test",
-   "type": "test"
-  },
-  {
-   "assigned": "2026-11-13",
-   "class": "MSI",
-   "details": "Assigned Fri Nov 13 (Project Announcement day), due next class Mon Nov 16",
-   "due": "2026-11-16",
-   "title": "Handout on Functions",
-   "type": "homework"
-  },
-  {
-   "assigned": "2026-11-13",
-   "class": "French",
-   "details": "Vocabulary worksheet, due Mon Nov 16",
-   "due": "2026-11-16",
-   "title": "Feuille d'exercices",
-   "type": "homework"
-  },
-  {
-   "assigned": "2026-11-16",
-   "class": "English",
-   "details": "No line range given in syllabus",
-   "due": "2026-11-16",
-   "title": "Odyssey XIX",
-   "type": "reading"
-  },
-  {
-   "assigned": "2026-11-16",
-   "class": "Latin",
-   "details": "Sequence of tenses; study for Vocabulary Quiz",
-   "due": "2026-11-16",
-   "title": "Vocabulary Quiz 45-46",
-   "type": "quiz"
-  },
-  {
-   "assigned": "2026-11-13",
-   "class": "French",
-   "details": "Vocab 3A + possessive adjectives; Semaine 12 note says Monday Nov 16, earlier baseline said Tue Nov 17, confirm with teacher",
-   "due": "2026-11-16",
-   "title": "Quiz: vocab 3A + possessive adjectives",
-   "type": "quiz"
-  },
-  {
-   "assigned": "2026-11-16",
-   "class": "Forces",
-   "details": "p.614 (notes in notebook), p.627 Commentary on Foreigners (annotate in textbook)",
-   "due": "2026-11-16",
-   "title": "Reading: Ming China",
-   "type": "reading"
-  },
-  {
-   "assigned": "2026-11-17",
-   "class": "English",
-   "details": "Odyssey XX.1-58, 189-305, 376-end + Emily Wilson's Article",
-   "due": "2026-11-17",
-   "title": "Odyssey XX + Emily Wilson article",
-   "type": "reading"
-  },
-  {
-   "assigned": "2026-11-17",
-   "class": "Latin",
-   "details": "Complete handout",
-   "due": "2026-11-17",
-   "title": "Handout (ut clause practice)",
-   "type": "homework"
-  },
-  {
-   "assigned": "2026-11-17",
-   "class": "Forces",
-   "details": "p.660-665",
-   "due": "2026-11-17",
-   "title": "Reading: Ming to Qing",
-   "type": "reading"
-  },
-  {
-   "assigned": "2026-11-18",
-   "class": "Latin",
-   "details": "11:00 AM, 100 pts; vocabulary, forms, identifying clauses, Second Punic War",
-   "due": "2026-11-18",
-   "title": "Latin Test",
-   "type": "test"
-  },
-  {
-   "assigned": "2026-11-18",
-   "class": "MSI",
-   "details": "1:10 PM; Circuits & Arduino unit",
-   "due": "2026-11-18",
-   "title": "Math-Sci Test",
-   "type": "test"
-  },
-  {
-   "assigned": "2026-11-18",
-   "class": "Arts",
-   "details": "3:00 PM, 40 pts",
-   "due": "2026-11-18",
-   "title": "Mythical Creature Linocut: edition of prints",
-   "type": "project"
-  },
-  {
-   "assigned": "2026-11-18",
-   "class": "English",
-   "details": "No line range given in syllabus",
-   "due": "2026-11-18",
-   "title": "Odyssey XXI",
-   "type": "reading"
-  },
-  {
-   "assigned": "2026-11-19",
-   "class": "Latin",
-   "details": "Scipio in Spain, to end of chapter; History / Ut Clause Practice",
-   "due": "2026-11-19",
-   "title": "Read Ancient Rome p.110 (Scipio in Spain) to end of chapter",
-   "type": "reading"
-  },
-  {
-   "assigned": "2026-11-19",
-   "class": "English",
-   "details": "No line range given in syllabus; RQ4 graded",
-   "due": "2026-11-19",
-   "title": "Reading Quiz 4 (Odyssey XXII)",
-   "type": "quiz"
-  },
-  {
-   "assigned": "2026-11-19",
-   "class": "Forces",
-   "details": "p.689-701 (skip 2nd paragraph), p.777-781 Persistence of the Qing Empire",
-   "due": "2026-11-19",
-   "title": "Reading: East Asia / Qing Empire",
-   "type": "reading"
-  },
-  {
-   "assigned": "2026-11-20",
-   "class": "MSI",
-   "details": "Circuits & Arduino project proposal",
-   "due": "2026-11-20",
-   "title": "Project proposal",
-   "type": "project"
-  },
-  {
-   "assigned": "2026-11-20",
-   "class": "Forces",
-   "details": "p.803-808",
-   "due": "2026-11-20",
-   "title": "Reading: Prophecy and Rebellion in China",
-   "type": "reading"
-  },
-  {
-   "assigned": "2026-11-23",
-   "class": "Latin",
-   "details": "Read Ch. 15 pp.117-120; study map of Hellenistic World",
-   "due": "2026-11-23",
-   "title": "Map Quiz",
-   "type": "quiz"
-  },
-  {
-   "assigned": "2026-11-23",
-   "class": "English",
-   "details": "",
-   "due": "2026-11-23",
-   "title": "Odyssey XXIII",
-   "type": "reading"
-  },
-  {
-   "assigned": "2026-11-24",
-   "class": "Latin",
-   "details": "Rome after the Punic War",
-   "due": "2026-11-24",
-   "title": "Reading: pp. 130-140",
-   "type": "reading"
-  },
-  {
-   "assigned": "2026-11-24",
-   "class": "English",
-   "details": "",
-   "due": "2026-11-24",
-   "title": "Odyssey XXIV",
-   "type": "reading"
-  },
-  {
-   "assigned": "2026-11-30",
-   "class": "Latin",
-   "details": "p.282 Ex. C all (#1=veniamus); Sentences Ex. A #1-10 (except 2, 9)",
-   "due": "2026-11-30",
-   "title": "Review 12 exercises",
-   "type": "homework"
-  },
-  {
-   "assigned": "2026-12-01",
-   "class": "Latin",
-   "details": "Study for quiz",
-   "due": "2026-12-01",
-   "title": "Subjunctive Quiz",
-   "type": "quiz"
-  },
-  {
-   "assigned": "2026-12-02",
-   "class": "Latin",
-   "details": "p.274 Ex. C #1-5; p.286 Ex. B #1, 3, 5, 8, 10",
-   "due": "2026-12-02",
-   "title": "Cum Clause & Ind. Question exercises",
-   "type": "homework"
-  },
-  {
-   "assigned": "2026-12-02",
-   "class": "English",
-   "details": "1:05 PM, 100 pts",
-   "due": "2026-12-02",
-   "title": "Essay #2",
-   "type": "essay"
-  },
-  {
-   "assigned": "2026-12-02",
-   "class": "Arts",
-   "details": "3:00 PM, 30 pts",
-   "due": "2026-12-02",
-   "title": "Color remix of mythical print",
-   "type": "project"
-  },
-  {
-   "assigned": "2026-12-03",
-   "class": "Latin",
-   "details": "p.274 Ex. C #1-5; p.286 Ex. B #4, 9; VQ 49",
-   "due": "2026-12-03",
-   "title": "Cum Clause exercises + VQ 49",
-   "type": "homework"
-  },
-  {
-   "assigned": "2026-12-03",
-   "class": "English",
-   "details": "Study for AWWW 5",
-   "due": "2026-12-03",
-   "title": "AWWW 5",
-   "type": "quiz"
-  },
-  {
-   "assigned": "2026-12-07",
-   "class": "Latin",
-   "details": "8:30 AM, 100 pts; Unit 2 Test",
-   "due": "2026-12-07",
-   "title": "Latin Test",
-   "type": "test"
-  },
-  {
-   "assigned": "2026-12-07",
-   "class": "Forces",
-   "details": "12:20 PM, 100 pts",
-   "due": "2026-12-07",
-   "title": "Oral presentation (first half of class)",
-   "type": "project"
-  },
-  {
-   "assigned": "2026-12-08",
-   "class": "Forces",
-   "details": "2:00 PM, 100 pts",
-   "due": "2026-12-08",
-   "title": "Oral presentation (second half of class)",
-   "type": "project"
-  },
-  {
-   "assigned": "2026-12-08",
-   "class": "MSI",
-   "details": "Circuits & Arduino project; syllabus only, no portal Assignment entry",
-   "due": "2026-12-08",
-   "title": "Project due",
-   "type": "project"
-  },
-  {
-   "assigned": "2026-12-09",
-   "class": "Arts",
-   "details": "3:00 PM, 50 pts; last day of MP2",
-   "due": "2026-12-09",
-   "title": "Mythical creature print self-assessment",
-   "type": "project"
-  },
-  {
-   "assigned": "2026-12-09",
-   "class": "English",
-   "details": "Study for AWWW 6; last day of MP2",
-   "due": "2026-12-09",
-   "title": "AWWW 6",
-   "type": "quiz"
-  },
-  {
-   "class": "English",
-   "title": "Mid-Year Exam",
-   "due": "2026-12-14",
-   "type": "test",
-   "details": "Mid-year exams: Latin + English"
-  },
-  {
-   "class": "Latin",
-   "title": "Mid-Year Exam",
-   "due": "2026-12-14",
-   "type": "test",
-   "details": "Mid-year exams: Latin + English"
-  },
-  {
-   "class": "French",
-   "title": "Mid-Year Exam",
-   "due": "2026-12-15",
-   "type": "test",
-   "details": "Mid-year exams: Math-Sci + French"
-  },
-  {
-   "class": "MSI",
-   "title": "Mid-Year Exam",
-   "due": "2026-12-15",
-   "type": "test",
-   "details": "Mid-year exams: Math-Sci + French"
-  },
-  {
-   "class": "Arts",
-   "title": "Mid-Year Exam",
-   "due": "2026-12-16",
-   "type": "test",
-   "details": "Mid-year exams: Arts + FGC"
-  },
-  {
-   "class": "Forces",
-   "title": "Mid-Year Exam",
-   "due": "2026-12-16",
-   "type": "test",
-   "details": "Mid-year exams: Arts + FGC"
-  }
- ],
- "days": {
-  "2026-11-13": "C",
-  "2026-11-16": "A",
-  "2026-11-17": "H",
-  "2026-11-18": "F",
-  "2026-11-19": "D",
-  "2026-11-20": "C",
-  "2026-11-23": "A",
-  "2026-11-24": "H"
- },
- "notes": [
-  "French quiz date discrepancy: Semaine 12 note says QZ LUNDI (Mon Nov 16) for vocab + possessive adjectives, but earlier baseline said Tue Nov 17; confirm with teacher",
-  "Glee and Health bulletin boards still blank on repeated loads; no homework verifiably posted for either",
-  "French Semaine 13 not posted yet (Topics end at Semaine 12)",
-  "Ohm's Law Worksheet still has no portal Assignment entry",
-  "Latin syllabus has no Nov 13 row and no Dec 8 row",
-  "Fall Play times changed: Fri Nov 20 7:00 PM and Sat Nov 21 2:00 PM (was 7:30 PM both nights)"
- ],
- "off": {
-  "2026-11-25": "Thanksgiving, no classes",
-  "2026-11-26": "Thanksgiving, no classes",
-  "2026-11-27": "Thanksgiving, no classes"
- },
- "source": "Muse, Blackbaud portal check 2026-11-12 4:13 PM EST",
- "special": {
-  "2026-11-11": "Veteran's Day, special order G-H-A-B-C-F, times differ",
-  "2026-11-12": "D-35 special schedule, times differ",
-  "2026-11-19": "D-Special schedule, times differ",
-  "2026-11-20": "C-20 special schedule, times differ",
-  "2026-11-24": "H-Special schedule, times differ",
-  "2026-12-09": "F-20 schedule, last day of MP2",
-  "2026-12-10": "D special schedule: review day",
-  "2026-12-11": "C special schedule: review day, late start",
-  "2026-12-14": "Mid-year exams: Latin, English",
-  "2026-12-15": "Mid-year exams: Math-Sci, French",
-  "2026-12-16": "Mid-year exams: Arts, FGC",
-  "2026-12-17": "Mid-year exams: make-up day",
-  "2026-12-18": "Mid-year exams; Holiday Concert 7:00 PM"
- },
- "updated_at": "2026-11-12T16:13:00-05:00"
+  "updated_at": "2026-11-30T20:25:00-05:00"
 }
