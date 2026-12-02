@@ -1,8 +1,7 @@
 {
-  "updated_at": "2026-12-01T16:15:00-05:00",
-  "source": "Muse, Blackbaud portal check 2026-12-01 4:12 PM EST + school Gmail check 2026-12-01 4:15 PM EST",
+  "updated_at": "2026-12-02T16:20:00-05:00",
+  "source": "Muse, Blackbaud portal check 2026-12-02 4:13 PM EST + school Gmail check 2026-12-02 4:17 PM EST",
   "days": {
-    "2026-12-01": "H",
     "2026-12-02": "F",
     "2026-12-03": "D",
     "2026-12-04": "C",
@@ -13,9 +12,7 @@
     "2026-12-11": "C"
   },
   "off": {
-    "2026-11-25": "Thanksgiving Holiday",
-    "2026-11-26": "Thanksgiving Holiday",
-    "2026-11-27": "Thanksgiving Holiday"
+    "2026-12-19": "Winter Break begins"
   },
   "special": {
     "2026-12-09": "F-20 special schedule, times differ",
@@ -23,6 +20,17 @@
     "2026-12-11": "C-Special Review Day, times differ"
   },
   "notes": [
+    "Nightly recheck Wed Dec 2, 4:00-4:13 PM EST (browser task, read-only; first sign-in attempt blocked — Google showed the school account Signed out and no saved login fit google.com; retry clicked the account tile, a password prompt appeared, the saved login filled it and sign-in succeeded). All 8 classes rechecked, all sources incl. Assignment Center Active/Past, November + December Calendars (List view), linked syllabus Google Docs, French Topics. Assignment Center UNCHANGED: 7 Active / 70 Past, total 77, 0 Missing, 0 Overdue. No new Assignment Center items. Essay 2 and Color Remix now marked Completed (both due today, Dec 2); the other five remain To do. No new bulletin posts (latest anywhere still Arts Nov 17). Day letters confirmed (Wed Dec 2 F through Fri Dec 11 C-Special Review Day, late start homeroom 9:00 AM). No separate Future view exists in the Assignment Center UI — future-due items appear in the Active list.",
+    "LATIN Dec 3 REWRITTEN AGAIN Dec 2: now 'p.274 Ex C - all, Study for vocabulary quiz' + VQ 49. 'Complete Handout' is gone from the Dec 3 row (was there in the Dec 1 read); p.274 Ex. C is back, now 'all' instead of #1-5. The Dec 3 row confirms the quiz is the vocabulary quiz (VQ 49).",
+    "ENGLISH EXAM ROOM CORRECTED Dec 2: the exam schedule PDF lists rooms per section; Brian's English section (Beam) is P23, not P22 (P22 is the Armstrong section's room). Mid-year English exam Mon Dec 14, 8:30-10:45 AM, P23.",
+    "FRENCH QUIZ Dec 4 re-verified Dec 2: still vocabulaire 3B + numéros 3B1 ONLY; aller/futur proche have NOT reappeared (2nd consecutive read). Study them anyway until Diop confirms.",
+    "School Gmail CHECKED Wed Dec 2, 4:13-4:17 PM EST (browser task, read-only, inbox loaded signed in as brian.yao@roxburylatin.org, no approval needed). 2 new messages since Tue Dec 1, 4:15 PM. No new Google security alert (only the known Mon Nov 16, 8:41 AM 'New sign-in on Mac OS' one).",
+    "NEW FROM GMAIL — FGC: 'Indo-Pacific Art: text of speech' due Mon Dec 7 (Classroom, posted Dec 1, 1:54 PM; partners draft together in one shared blank Google Doc). Edpuzzle 'SKILL: Speech Hooks' due Fri Dec 4, 3:15 PM, 10 pts (posted Dec 1, 2:11 PM). Both added as Forces items.",
+    "NEW FROM GMAIL — Diop's Dec 1 'Devoir pour demain!' attachment contents now known (worksheet: professions; synonyms/antonyms in the feminine; writing numbers and feminine nouns/adjectives; number operations; translation). It says nothing about aller/futur proche or the Dec 4 quiz. This is the Assignment 2 worksheet due Thu Dec 3.",
+    "NEW FROM GMAIL (dated notes): Thu Dec 3, G block: midyear exam prep meeting with Mrs. Dromgoole, P25 (Mr. Cervas' room); bring questions, reschedule conflicting appointments (e.g. advisor meetings). Fri Dec 4: schoolwide pep rally right after school, then varsity hockey vs. St. George's, 6:00 PM, Hennessy Rink (Blackout theme; pre-game pizza for those who fill out the form).",
+    "Glee and Health bulletin boards still blank (twenty-fourth consecutive portal check).",
+    "AWWW: AWWW 5 is Thu Dec 3 (reminder triggered Mon Nov 30). AWWW 6 is Wed Dec 9 (3 days before = Sun Dec 6). No AWWW reminder tonight (Wed Dec 2).",
+    "Delivery: homework.json pushed straight to the shxbainu/rl-planner repo via the GitHub Contents API — no Crosswalk post, per the Nov 30 standing order not to use the card-needing connector route.",
     "Nightly recheck Tue Dec 1, 4:00-4:12 PM EST (browser task, read-only, signed in as Brian.yao@roxburylatin.org via saved Google login; no password asked or entered). All 8 classes rechecked, all sources incl. Assignment Center Active/Past, November + December Calendars (List view), linked syllabus Google Docs, French Topics. Assignment Center UNCHANGED: 7 Active / 70 Past, total 77, 0 Missing, 0 Overdue, 0 due today. No new bulletin posts (newest anywhere still Arts Nov 17). Day letters confirmed (Tue Dec 1 H through Fri Dec 11 C-Special Review Day, late start homeroom 9:00 AM).",
     "MID-YEAR EXAM SCHEDULE RELEASED Dec 1: portal calendar Dec 14-18 events now link 'Dec 2026 Exam Schedule.pdf' (timestamp Dec 1, 12:45 PM); Bryan Dunn email Mon Nov 30, 9:13 PM confirms 5 exam days (up from 4). Class IV: Mon Dec 14, 8:30-10:45 AM English 9 (Beam, P22); Tue Dec 15, 8:30-10:45 AM MSI (Lieb, E23); Wed Dec 16, 8:30-10:30 AM French 1 (Diop, Refectory); Thu Dec 17, 12:00-2:15 PM Latin 2-3 (Reid, J22); Fri Dec 18, 12:00-2:15 PM FGC (Dromgoole, P25). No exams for Arts 9, Glee Club, or Health & Wellness 9. Added as test items; the old unconfirmed per-subject splits (v29) are superseded.",
     "LATIN TEST TIME RESOLVED: Dec 7 Latin Test is 8:30 AM — Assignment Center now agrees with the syllabus (was 10:15 AM Nov 30); Dec 7 calendar shows Latin 8:30-9:15 AM.",
@@ -100,22 +108,6 @@
   ],
   "assignments": [
     {
-      "assigned": "2026-11-30",
-      "class": "French",
-      "details": "Exercices 2, 3 p.148 (D'Accord 1); Feuille d'exercices (no page number given); due 7:30 AM per Topics; bring to class, do not submit. Page corrected from p.118 (Nov 29 read) to p.148 (Nov 30 read — page clearly says p.148 in topic text and assignment detail).",
-      "due": "2026-12-01",
-      "title": "Unité 3B Assignment 1 — Ex. 2-3 p.148 + worksheet",
-      "type": "homework"
-    },
-    {
-      "assigned": "2026-12-01",
-      "class": "Latin",
-      "details": "Dec 1 syllabus row now reads only 'Ut Clause Practice | Complete Handout' — p.282 Ex. C All and 'Study for the quiz' no longer appear on the row (removed). No dated subjunctive quiz entry anywhere (Assignment Center, calendar Dec 1/Dec 2); the Dec 7 Test covers subjunctive use.",
-      "due": "2026-12-01",
-      "title": "Ut Clause Practice — Complete Handout",
-      "type": "quiz"
-    },
-    {
       "assigned": "2026-12-02",
       "class": "Arts",
       "details": "3:00 PM, 30 pts",
@@ -134,7 +126,7 @@
     {
       "assigned": "2026-11-30",
       "class": "English",
-      "details": "Minimum 800 words, MLA format with a Works Cited (Beam email Mon Nov 30, 9:21 AM, Google Classroom \"New assignment: Odyssey Final Essay\"); Beam \"Due tomorrow\" notice Tue Dec 1, 1:06 PM confirms due Dec 2. Very likely the same assignment as Essay 2 due Dec 2, 1:05 PM (100 pts) — same due date, same class — but still not confirmed identical; listed separately until confirmed. NOT in the portal Assignment Center (Classroom only).",
+      "details": "Analytical essay on multiple interpretations of a character/scene, drawing from the Odyssey and at least one supplemental text (Circe, The Lost Books of the Odyssey, or The Penelopiad); minimum 800 words, Works Cited, MLA formatting; a typo in the title or first sentence costs 1/3 of a letter grade (Beam email Tue Dec 1, 1:06 PM \"Due tomorrow\" notice confirms due Dec 2). Very likely the same assignment as Essay 2 due Dec 2, 1:05 PM (100 pts) — same due date, same class — but still not confirmed identical; listed separately until confirmed. NOT in the portal Assignment Center (Classroom only).",
       "due": "2026-12-02",
       "title": "Odyssey Final Essay",
       "type": "essay"
@@ -158,17 +150,9 @@
     {
       "assigned": "2026-12-01",
       "class": "French",
-      "details": "Feuille d'exercices (no page number given); assigned in class Dec 1, due next class",
+      "details": "Feuille d'exercices (Diop email Tue Dec 1, 2:01 PM \"Devoir pour demain!\" with photo attachment; contents read Dec 2): professions; synonyms/antonyms in the feminine; writing numbers and feminine nouns/adjectives; number operations; translation. Assigned in class Dec 1, due next class. The email says nothing about aller/futur proche or the Dec 4 quiz.",
       "due": "2026-12-03",
       "title": "Unité 3B Assignment 2 — worksheet",
-      "type": "homework"
-    },
-    {
-      "assigned": "2026-12-03",
-      "class": "Latin",
-      "details": "REWRITTEN Dec 1 read: now \"Complete Handout, Study for quiz\". p.274 Ex. C #1-5 and p.286 Ex. B #4, 9 DROPPED (were in the Nov 30 read). VQ 49 is a separate quiz item the same day.",
-      "due": "2026-12-03",
-      "title": "Complete Handout, Study for quiz",
       "type": "homework"
     },
     {
@@ -180,6 +164,14 @@
       "type": "quiz"
     },
     {
+      "assigned": "2026-12-03",
+      "class": "Latin",
+      "details": "REWRITTEN Dec 2 read: now \"p.274 Ex C - all, Study for vocabulary quiz\". \"Complete Handout\" is GONE from the Dec 3 row (was in the Dec 1 read); p.274 Ex. C is back, now \"all\" instead of #1-5. The Dec 3 row confirms the quiz is the vocabulary quiz. VQ 49 is a separate quiz item the same day.",
+      "due": "2026-12-03",
+      "title": "p.274 Ex. C — all, Study for vocabulary quiz",
+      "type": "homework"
+    },
+    {
       "assigned": "2026-11-24",
       "class": "Arts",
       "details": "11:00 AM, 40 pts; submit an edition of 3 to 5 matching black and white prints of your mythical creature; first seen in the Assignment Center Tue Nov 24",
@@ -188,9 +180,17 @@
       "type": "project"
     },
     {
+      "class": "Forces",
+      "title": "Edpuzzle — SKILL: Speech Hooks",
+      "assigned": "2026-12-01",
+      "due": "2026-12-04",
+      "type": "homework",
+      "details": "3:15 PM, 10 pts (Google Classroom, posted Tue Dec 1, 2:11 PM; found in school Gmail Dec 2). Relates to the Dec 7-8 oral presentations."
+    },
+    {
       "assigned": "2026-12-03",
       "class": "French",
-      "details": "Quiz in class on vocabulaire 3B and numéros 3B1 ONLY. Coverage NARROWED Dec 1 read: the Unité 3B page now lists only vocabulaire 3B et les numéros 3B1 — verb aller and futur proche are no longer mentioned there (Nov 30 read listed them). Study aller/futur proche anyway until Diop confirms.",
+      "details": "Quiz in class on vocabulaire 3B and numéros 3B1 ONLY. Coverage NARROWED Dec 1 read: the Unité 3B page now lists only vocabulaire 3B et les numéros 3B1 — verb aller and futur proche are no longer mentioned there (Nov 30 read listed them). Re-verified Dec 2 (2nd consecutive read): aller/futur proche have NOT reappeared. Study aller/futur proche anyway until Diop confirms.",
       "due": "2026-12-04",
       "title": "Quiz: Vocabulaire 3B et numéros 3B1",
       "type": "quiz"
@@ -210,6 +210,14 @@
       "due": "2026-12-07",
       "title": "Odyssey Universe Reading",
       "type": "reading"
+    },
+    {
+      "class": "Forces",
+      "title": "Indo-Pacific Art: text of speech",
+      "assigned": "2026-12-01",
+      "due": "2026-12-07",
+      "type": "homework",
+      "details": "Partners draft the speech text together in one shared blank Google Doc (Google Classroom, posted Tue Dec 1, 1:54 PM; found in school Gmail Dec 2). Relates to the Dec 7-8 oral presentations."
     },
     {
       "assigned": "2026-12-07",
@@ -302,7 +310,7 @@
     {
       "assigned": "2026-12-01",
       "class": "English",
-      "details": "8:30-10:45 AM, P22 (Beam); mid-year exam schedule published Dec 1, 2026 (portal calendar PDF 'Dec 2026 Exam Schedule.pdf', timestamp Dec 1, 12:45 PM; Bryan Dunn email Nov 30, 9:13 PM). No exam listed for Arts 9, Glee Club, or Health & Wellness 9.",
+      "details": "8:30-10:45 AM, P23 (Beam's section — corrected Dec 2: the exam schedule PDF lists rooms per section and P22 is the Armstrong section's room). Mid-year exam schedule published Dec 1, 2026 (portal calendar PDF 'Dec 2026 Exam Schedule.pdf', timestamp Dec 1, 12:45 PM; Bryan Dunn email Nov 30, 9:13 PM). No exam listed for Arts 9, Glee Club, or Health & Wellness 9.",
       "due": "2026-12-14",
       "title": "Mid-Year Exam",
       "type": "test"
