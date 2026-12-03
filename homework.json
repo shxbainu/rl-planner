@@ -1,8 +1,7 @@
 {
-  "updated_at": "2026-12-02T16:20:00-05:00",
-  "source": "Muse, Blackbaud portal check 2026-12-02 4:13 PM EST + school Gmail check 2026-12-02 4:17 PM EST",
+  "updated_at": "2026-12-03T16:20:00-05:00",
+  "source": "Muse, Blackbaud portal check 2026-12-03 4:10 PM EST + school Gmail check 2026-12-03 4:12 PM EST",
   "days": {
-    "2026-12-02": "F",
     "2026-12-03": "D",
     "2026-12-04": "C",
     "2026-12-07": "A",
@@ -20,6 +19,19 @@
     "2026-12-11": "C-Special Review Day, times differ"
   },
   "notes": [
+    "Nightly recheck Thu Dec 3, 4:00-4:10 PM EST (browser task, read-only, signed in as Brian.yao@roxburylatin.org via saved Google login; no password prompt, no blocks). All 8 classes rechecked, all sources incl. Assignment Center Active/Past, November + December Calendars (List view), linked syllabus Google Docs, French Topics. Assignment Center CHANGED: now 5 Active / 72 Past, total 77 (was 7 / 70). No new Active items — the two Dec 2 items moved to Past: Essay 2 (English 9, now Completed) and Color Remix of Mythical Print (Arts 9, now Completed; the Arts topic page's Past list labels it 'Overdue' but its detail page shows Status: Completed — portal display inconsistency). 0 Missing, 0 Overdue, 0 due today. No new bulletin posts (latest anywhere still Arts Nov 17). Day letters confirmed (Thu Dec 3 D through Fri Dec 11 C-Special Review Day, late start homeroom 9:00 AM).",
+    "LATIN Dec 9 CORRECTION Dec 3: 'Multiple-choice grammar' is NOT a Dec 9 assignment — it is the header of the Course Expectations section above the Dec 9 row; the Dec 9 row itself is only 'p.286 Ex. B: All' with a blank homework column. Item title corrected in this file.",
+    "ARTS SELF-ASSESSMENT TIME CORRECTED Dec 3: portal shows due Wed Dec 9 at 8:30 AM, NOT 3:00 PM — confirmed in three places (Assignment Center, Arts topic page, assignment detail page: Assigned 12/07/2026 7:00 AM, Due 12/09/2026 8:30 AM). Whether the time changed overnight or the baseline's 3:00 PM was wrong cannot be dated from tonight's check; 8:30 AM is the portal value.",
+    "FRENCH QUIZ Dec 4 re-verified Dec 3: still vocabulaire 3B + numéros 3B1 ONLY; aller/futur proche have NOT reappeared anywhere in Unité 3B (3rd consecutive read). Study them anyway until Diop confirms.",
+    "AWWW: AWWW 5 is TODAY Thu Dec 3 (reminder triggered Mon Nov 30). AWWW 6 is Wed Dec 9 (3 days before = Sun Dec 6). No AWWW reminder tonight (Thu Dec 3).",
+    "School Gmail CHECKED Thu Dec 3, 4:10-4:12 PM EST (browser task, read-only, inbox loaded signed in as brian.yao@roxburylatin.org, no approval needed). Exactly 1 new message since Wed Dec 2, 4:17 PM. No new Google security alert (only the known Mon Nov 16, 8:41 AM 'New sign-in on Mac OS' one).",
+    "NEW FROM GMAIL — Erin Dromgoole, Thu Dec 3, 2:09 PM, 'MY Exam prep': thanks the class for a productive G block today (midyear exam prep in P25); she is available in homeroom for questions; links a slideshow and a worksheet from today's meeting (not opened); advises bringing the worksheet to the next advisor meeting (no date given) and gives study-plan advice (determine WHAT to study — 4-5 'units' per class; WHEN — list each unit on a study calendar; HOW — actively, pen to paper). No other dated commitment in the message.",
+    "CALENDAR: Dec 10 D-Special times verified (French 8:30-9:10, FGC 9:15-9:55, Arts 10:00-10:40, Glee 11:30-12:45, Latin 12:50-1:30, English 1:35-2:15, MSI 2:20-3:00). Dec 11 C-Special times verified (Homeroom 9:00, Hall Pre-Exam 9:10-9:30, MSI 9:35-10:05, French 10:10-10:40, FGC 10:45-11:15, Arts 11:20-11:50, Latin 1:40-2:10, English 2:15-2:45). Dec 9 F-20 shifted times re-verified. Mid-year exam schedule re-verified against the linked PDF (footer 12/1/2026 12:45:44): English Dec 14 P23, MSI Dec 15 E23, French Dec 16 Refectory, Latin Dec 17 J22, FGC Dec 18 P25 — unchanged.",
+    "HOLIDAY CONCERT VENUE FLIPPED AGAIN: tonight's December calendar lists Fri Dec 18, 7:00-8:30 PM, Smith Theater (with rehearsals JuCho 2:15-3:15, Glee 3:15-4:30, Latonics 4:30-5:45, dinner 5:45, show call 6:30 PM); Dec 1-2 reads said Rousmaniere Hall. Venue uncertain — verify closer to the date.",
+    "MSI: Dec 7 is Test Review, Dec 8 Project Due (day 26), Dec 9-11 Review, end of MP2. Still NO Assignment Center entry for the Dec 8 project (syllabus/Topics only).",
+    "FGC Works Cited due Dec 7 still NOT in the portal anywhere — it exists only in Google Classroom (Gmail notification Mon Nov 30, 12:50 PM). Odyssey Final Essay likewise Classroom-only (no portal Assignment Center entry); its submission status in Classroom was not verified. Both kept in this file from Gmail/Classroom.",
+    "Glee and Health bulletin boards still blank (twenty-fifth consecutive portal check).",
+    "Delivery: homework.json pushed straight to the shxbainu/rl-planner repo via the GitHub Contents API — no Crosswalk post, per the Nov 30 standing order not to use the card-needing connector route.",
     "Nightly recheck Wed Dec 2, 4:00-4:13 PM EST (browser task, read-only; first sign-in attempt blocked — Google showed the school account Signed out and no saved login fit google.com; retry clicked the account tile, a password prompt appeared, the saved login filled it and sign-in succeeded). All 8 classes rechecked, all sources incl. Assignment Center Active/Past, November + December Calendars (List view), linked syllabus Google Docs, French Topics. Assignment Center UNCHANGED: 7 Active / 70 Past, total 77, 0 Missing, 0 Overdue. No new Assignment Center items. Essay 2 and Color Remix now marked Completed (both due today, Dec 2); the other five remain To do. No new bulletin posts (latest anywhere still Arts Nov 17). Day letters confirmed (Wed Dec 2 F through Fri Dec 11 C-Special Review Day, late start homeroom 9:00 AM). No separate Future view exists in the Assignment Center UI — future-due items appear in the Active list.",
     "LATIN Dec 3 REWRITTEN AGAIN Dec 2: now 'p.274 Ex C - all, Study for vocabulary quiz' + VQ 49. 'Complete Handout' is gone from the Dec 3 row (was there in the Dec 1 read); p.274 Ex. C is back, now 'all' instead of #1-5. The Dec 3 row confirms the quiz is the vocabulary quiz (VQ 49).",
     "ENGLISH EXAM ROOM CORRECTED Dec 2: the exam schedule PDF lists rooms per section; Brian's English section (Beam) is P23, not P22 (P22 is the Armstrong section's room). Mid-year English exam Mon Dec 14, 8:30-10:45 AM, P23.",
@@ -108,38 +120,6 @@
   ],
   "assignments": [
     {
-      "assigned": "2026-12-02",
-      "class": "Arts",
-      "details": "3:00 PM, 30 pts",
-      "due": "2026-12-02",
-      "title": "Color Remix of Mythical Print",
-      "type": "project"
-    },
-    {
-      "assigned": "2026-12-02",
-      "class": "English",
-      "details": "1:05 PM, 100 pts",
-      "due": "2026-12-02",
-      "title": "Essay 2",
-      "type": "essay"
-    },
-    {
-      "assigned": "2026-11-30",
-      "class": "English",
-      "details": "Analytical essay on multiple interpretations of a character/scene, drawing from the Odyssey and at least one supplemental text (Circe, The Lost Books of the Odyssey, or The Penelopiad); minimum 800 words, Works Cited, MLA formatting; a typo in the title or first sentence costs 1/3 of a letter grade (Beam email Tue Dec 1, 1:06 PM \"Due tomorrow\" notice confirms due Dec 2). Very likely the same assignment as Essay 2 due Dec 2, 1:05 PM (100 pts) — same due date, same class — but still not confirmed identical; listed separately until confirmed. NOT in the portal Assignment Center (Classroom only).",
-      "due": "2026-12-02",
-      "title": "Odyssey Final Essay",
-      "type": "essay"
-    },
-    {
-      "assigned": "2026-12-02",
-      "class": "Latin",
-      "details": "REWRITTEN Dec 1 read: now \"Read Chapter 49, p.286 Ex. B: All\". p.274 Ex. C #1-5 DROPPED (was in the Nov 30 read); p.286 Ex. B is now All, not #1, 3, 5, 8, 10.",
-      "due": "2026-12-02",
-      "title": "Cum Clause & Ind. Question: Read Ch. 49, p.286 Ex. B: All",
-      "type": "homework"
-    },
-    {
       "assigned": "2026-12-03",
       "class": "English",
       "details": "Graded assessment",
@@ -190,7 +170,7 @@
     {
       "assigned": "2026-12-03",
       "class": "French",
-      "details": "Quiz in class on vocabulaire 3B and numéros 3B1 ONLY. Coverage NARROWED Dec 1 read: the Unité 3B page now lists only vocabulaire 3B et les numéros 3B1 — verb aller and futur proche are no longer mentioned there (Nov 30 read listed them). Re-verified Dec 2 (2nd consecutive read): aller/futur proche have NOT reappeared. Study aller/futur proche anyway until Diop confirms.",
+      "details": "Quiz in class on vocabulaire 3B and numéros 3B1 ONLY. Coverage NARROWED Dec 1 read: the Unité 3B page now lists only vocabulaire 3B et les numéros 3B1 — verb aller and futur proche are no longer mentioned there (Nov 30 read listed them). Re-verified Dec 2 and Dec 3 (3rd consecutive read): aller/futur proche have NOT reappeared anywhere in Unité 3B. Study aller/futur proche anyway until Diop confirms.",
       "due": "2026-12-04",
       "title": "Quiz: Vocabulaire 3B et numéros 3B1",
       "type": "quiz"
@@ -278,7 +258,7 @@
     {
       "assigned": "2026-12-09",
       "class": "Arts",
-      "details": "3:00 PM, 50 pts",
+      "details": "8:30 AM, 50 pts. CORRECTED Dec 3 read: the portal shows 8:30 AM in three places (Assignment Center, Arts topic page, assignment detail page: Assigned 12/07/2026 7:00 AM, Due 12/09/2026 8:30 AM) — the baseline's 3:00 PM was wrong or the time changed; cannot be dated from tonight's check. Use 8:30 AM.",
       "due": "2026-12-09",
       "title": "Self-Assessment of Linocut Project",
       "type": "project"
@@ -294,9 +274,9 @@
     {
       "assigned": "2026-12-01",
       "class": "Latin",
-      "details": "Dec 9 Review Day row: p.286 Ex. B: All, Multiple-choice grammar. Same exercise as the Dec 2 homework; listed as it appears on the Dec 9 review-day row.",
+      "details": "Dec 9 Review Day row: p.286 Ex. B: All. CORRECTED Dec 3 read: 'Multiple-choice grammar' is the header of the Course Expectations section above that row, not a Dec 9 assignment; the Dec 9 row's own homework column is blank. Same exercise as the Dec 2 homework; listed as it appears on the Dec 9 review-day row.",
       "due": "2026-12-09",
-      "title": "Review Day — p.286 Ex. B: All, Multiple-choice grammar",
+      "title": "Review Day — p.286 Ex. B: All",
       "type": "homework"
     },
     {
