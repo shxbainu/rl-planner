@@ -1,8 +1,7 @@
 {
-  "updated_at": "2026-12-03T16:20:00-05:00",
-  "source": "Muse, Blackbaud portal check 2026-12-03 4:10 PM EST + school Gmail check 2026-12-03 4:12 PM EST",
+  "updated_at": "2026-12-04T16:20:00-05:00",
+  "source": "Muse, Blackbaud portal check 2026-12-04 4:08 PM EST",
   "days": {
-    "2026-12-03": "D",
     "2026-12-04": "C",
     "2026-12-07": "A",
     "2026-12-08": "H",
@@ -19,6 +18,17 @@
     "2026-12-11": "C-Special Review Day, times differ"
   },
   "notes": [
+    "Nightly recheck Fri Dec 4, 3:58-4:08 PM EST (browser task, read-only, signed in as Brian.yao@roxburylatin.org via saved Google login; SSO redirected automatically, no password prompt, no blocks). All 8 classes rechecked, all sources incl. Assignment Center Active/Past, December Calendar (List view), linked syllabus Google Docs, French Topics. Assignment Center: 5 Active / 73 Past, total 78 (was 5 / 72, total 77). No new Active items and no item moved from Active to Past — the +1 Past is AWWW 5 (Thu Dec 3, now Graded). 0 Missing, 0 Overdue. No new bulletin posts (latest anywhere still Arts Nov 17). Day letters confirmed (Fri Dec 4 C through Fri Dec 11 C-Special Review Day, late start homeroom 9:00 AM). Mid-year exam schedule unchanged (PDF footer 12/1/2026 12:45:44).",
+    "FRENCH ASSIGNMENT 4 PAGE CORRECTED Dec 4: Ex. 1-3 p.152 (D'Accord 1), NOT p.122 — the page number has now changed twice (p.134 Nov 29 4:11 PM read, p.122 Nov 30 read). Check the book in class. The Nov 30 read also listed a Feuille d'exercices with this assignment; tonight's read did not mention one — kept, verify.",
+    "FRENCH QUIZ Dec 4 re-verified: still vocabulaire 3B + numéros 3B1 ONLY; aller/futur proche appear NOWHERE on the Unité 3B page (4th consecutive read). Study them anyway until Diop confirms.",
+    "MSI CORRECTION Dec 4: Dec 7 is Project Work, NOT Test Review (the Dec 3 note said Test Review; the syllabus as read tonight says Project Work). Dec 8 Project Due, Dec 9-11 Review, end of MP2. Still NO Assignment Center entry for the Dec 8 project (MSI Active 0, Past 3).",
+    "LINOCUT: Mythical Creature Linocut Edition of Prints due today Fri Dec 4, 11:00 AM, 40 pts — status Completed in the Assignment Center (still listed under Active). Arts Self-Assessment due Wed Dec 9, 8:30 AM, 50 pts — confirmed again tonight, status already Completed.",
+    "FGC Edpuzzle 'SKILL: Speech Hooks' due today Fri Dec 4, 3:15 PM, 10 pts: still NO portal entry anywhere (not in the Assignment Center — FGC Active is only the two Oral Presentations — not in the FGC Assignments tab, not in the FGC syllabus). Google Classroom itself was not opened, so a Classroom-only posting cannot be confirmed or ruled out from the portal. Kept in this file from Gmail (Classroom, posted Dec 1, 2:11 PM).",
+    "HOLIDAY CONCERT VENUE FLIPPED AGAIN: tonight's December calendar lists Fri Dec 18, 7:00 PM, Rousmaniere Hall (show call 6:30 PM Smith Theater; rehearsals JuCho 2:15-3:15, Glee 3:15-4:30, Latonics 4:30-5:45, dinner 5:45 Jarvis Refectory); the Dec 3 read said Smith Theater. Venue uncertain — verify closer to the date.",
+    "AWWW: AWWW 5 (Thu Dec 3) is now Graded in the Assignment Center Past list. AWWW 6 is Wed Dec 9 (3 days before = Sun Dec 6). No AWWW reminder tonight (Fri Dec 4).",
+    "Glee and Health bulletin boards still blank (twenty-sixth consecutive portal check).",
+    "CALENDAR items present tonight that were not in prior notes (not confirmed new — no prior-day calendar list to compare): Hanukkah Begins Fri Dec 4; Varsity Vex Dec 4-5 (WPI, Worcester); Board of Trustees Meeting Tue Dec 8, 3:15-5:45 PM; Hanukkah Ends Sat Dec 12. (Wreath Laying Ceremony Sat Dec 5, 10 AM-1 PM; SAT Sat Dec 5; Winter Musical auditions Dec 7-9 + callbacks Dec 10; German Centre visit Mon Dec 7, 3:15-4:15 PM; Smith Scholar Series on AI Tue Dec 8, 8:30-9:15 AM; ACT Sat Dec 12 — already noted.)",
+    "Delivery: homework.json pushed straight to the shxbainu/rl-planner repo via the GitHub Contents API — no Crosswalk post, per the Nov 30 standing order not to use the card-needing connector route. School Gmail check follows separately.",
     "Nightly recheck Thu Dec 3, 4:00-4:10 PM EST (browser task, read-only, signed in as Brian.yao@roxburylatin.org via saved Google login; no password prompt, no blocks). All 8 classes rechecked, all sources incl. Assignment Center Active/Past, November + December Calendars (List view), linked syllabus Google Docs, French Topics. Assignment Center CHANGED: now 5 Active / 72 Past, total 77 (was 7 / 70). No new Active items — the two Dec 2 items moved to Past: Essay 2 (English 9, now Completed) and Color Remix of Mythical Print (Arts 9, now Completed; the Arts topic page's Past list labels it 'Overdue' but its detail page shows Status: Completed — portal display inconsistency). 0 Missing, 0 Overdue, 0 due today. No new bulletin posts (latest anywhere still Arts Nov 17). Day letters confirmed (Thu Dec 3 D through Fri Dec 11 C-Special Review Day, late start homeroom 9:00 AM).",
     "LATIN Dec 9 CORRECTION Dec 3: 'Multiple-choice grammar' is NOT a Dec 9 assignment — it is the header of the Course Expectations section above the Dec 9 row; the Dec 9 row itself is only 'p.286 Ex. B: All' with a blank homework column. Item title corrected in this file.",
     "ARTS SELF-ASSESSMENT TIME CORRECTED Dec 3: portal shows due Wed Dec 9 at 8:30 AM, NOT 3:00 PM — confirmed in three places (Assignment Center, Arts topic page, assignment detail page: Assigned 12/07/2026 7:00 AM, Due 12/09/2026 8:30 AM). Whether the time changed overnight or the baseline's 3:00 PM was wrong cannot be dated from tonight's check; 8:30 AM is the portal value.",
@@ -120,41 +130,9 @@
   ],
   "assignments": [
     {
-      "assigned": "2026-12-03",
-      "class": "English",
-      "details": "Graded assessment",
-      "due": "2026-12-03",
-      "title": "AWWW 5",
-      "type": "quiz"
-    },
-    {
-      "assigned": "2026-12-01",
-      "class": "French",
-      "details": "Feuille d'exercices (Diop email Tue Dec 1, 2:01 PM \"Devoir pour demain!\" with photo attachment; contents read Dec 2): professions; synonyms/antonyms in the feminine; writing numbers and feminine nouns/adjectives; number operations; translation. Assigned in class Dec 1, due next class. The email says nothing about aller/futur proche or the Dec 4 quiz.",
-      "due": "2026-12-03",
-      "title": "Unité 3B Assignment 2 — worksheet",
-      "type": "homework"
-    },
-    {
-      "assigned": "2026-12-03",
-      "class": "Latin",
-      "details": "Study for Vocabulary Quiz",
-      "due": "2026-12-03",
-      "title": "Vocabulary Quiz 49",
-      "type": "quiz"
-    },
-    {
-      "assigned": "2026-12-03",
-      "class": "Latin",
-      "details": "REWRITTEN Dec 2 read: now \"p.274 Ex C - all, Study for vocabulary quiz\". \"Complete Handout\" is GONE from the Dec 3 row (was in the Dec 1 read); p.274 Ex. C is back, now \"all\" instead of #1-5. The Dec 3 row confirms the quiz is the vocabulary quiz. VQ 49 is a separate quiz item the same day.",
-      "due": "2026-12-03",
-      "title": "p.274 Ex. C — all, Study for vocabulary quiz",
-      "type": "homework"
-    },
-    {
       "assigned": "2026-11-24",
       "class": "Arts",
-      "details": "11:00 AM, 40 pts; submit an edition of 3 to 5 matching black and white prints of your mythical creature; first seen in the Assignment Center Tue Nov 24",
+      "details": "11:00 AM, 40 pts; submit an edition of 3 to 5 matching black and white prints of your mythical creature; first seen in the Assignment Center Tue Nov 24. Status Completed in the Assignment Center Fri Dec 4 read (still listed under Active).",
       "due": "2026-12-04",
       "title": "Mythical Creature Linocut: Edition of Prints",
       "type": "project"
@@ -170,7 +148,7 @@
     {
       "assigned": "2026-12-03",
       "class": "French",
-      "details": "Quiz in class on vocabulaire 3B and numéros 3B1 ONLY. Coverage NARROWED Dec 1 read: the Unité 3B page now lists only vocabulaire 3B et les numéros 3B1 — verb aller and futur proche are no longer mentioned there (Nov 30 read listed them). Re-verified Dec 2 and Dec 3 (3rd consecutive read): aller/futur proche have NOT reappeared anywhere in Unité 3B. Study aller/futur proche anyway until Diop confirms.",
+      "details": "Quiz in class on vocabulaire 3B and numéros 3B1 ONLY. Coverage NARROWED Dec 1 read: the Unité 3B page now lists only vocabulaire 3B et les numéros 3B1 — verb aller and futur proche are no longer mentioned there (Nov 30 read listed them). Re-verified Dec 2, Dec 3 and Dec 4 (4th consecutive read): aller/futur proche appear NOWHERE on the Unité 3B page. Study aller/futur proche anyway until Diop confirms.",
       "due": "2026-12-04",
       "title": "Quiz: Vocabulaire 3B et numéros 3B1",
       "type": "quiz"
@@ -218,9 +196,9 @@
     {
       "assigned": "2026-12-04",
       "class": "French",
-      "details": "Exercices 1, 2, 3 p.122 (D'Accord 1); Feuille d'exercices; assigned in class Dec 4, due next class. SUPERSEDES the 4:11 PM read (old A4: worksheet + Ex. 1-3 p.134)",
+      "details": "Exercices 1, 2, 3 p.152 (D'Accord 1); Feuille d'exercices; assigned in class Dec 4, due next class. CORRECTED Dec 4 read: the page is p.152 — the page number has now changed twice (p.134 in the Nov 29 4:11 PM read, p.122 in the Nov 30 read), so check the book in class. The Nov 30 read also listed a Feuille d'exercices with this assignment; tonight's read did not mention one — kept, verify.",
       "due": "2026-12-07",
-      "title": "Unité 3B Assignment 4 — Ex. 1-3 p.122 + worksheet",
+      "title": "Unité 3B Assignment 4 — Ex. 1-3 p.152 + worksheet",
       "type": "homework"
     },
     {
