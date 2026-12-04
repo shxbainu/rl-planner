@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T16:20:00-05:00",
-  "source": "Muse, Blackbaud portal check 2026-12-04 4:08 PM EST",
+  "updated_at": "2026-12-04T16:25:00-05:00",
+  "source": "Muse, Blackbaud portal check 2026-12-04 4:08 PM EST + school Gmail check 2026-12-04 4:10 PM EST",
   "days": {
     "2026-12-04": "C",
     "2026-12-07": "A",
@@ -18,6 +18,11 @@
     "2026-12-11": "C-Special Review Day, times differ"
   },
   "notes": [
+    "School Gmail CHECKED Fri Dec 4, 4:09-4:10 PM EST (browser task, read-only, inbox loaded signed in as brian.yao@roxburylatin.org, no approval needed). 5 new messages since Thu Dec 3, 4:12 PM. No new Google security alert (only the known Mon Nov 16, 8:41 AM 'New sign-in on Mac OS' one).",
+    "NEW FROM GMAIL — Mysha Kuhlmann, Fri Dec 4, 10:44 AM, 'Class IV Health Class Announcements': No Health classes next Wed Dec 9 and Fri Dec 11 during H block. Health class ends mid-January: Wednesday sections meet Jan 6 and Jan 13; Friday sections meet Jan 8 and Jan 15. The email does not state which day is Brian's section; the portal schedule has Brian's Health on Wednesdays (F day, 10:10-10:55), so his remaining meetings are Jan 6 and Jan 13 — verify. CONFLICT: the portal's verified Dec 9 F-20 schedule lists Health 10:35-11:20, but this email says no Health class Wed Dec 9 — the email is newer and from the teacher; confirm with Ms. Kuhlmann.",
+    "NEW FROM GMAIL — Jim Ryan, Fri Dec 4, 1:10 PM (Google Forms): 'Winter sport? (Yes or No) [ Please respond!]' — form asking 'Are you participating in a winter sport at RL?' No date or deadline stated in the email.",
+    "GMAIL — other new messages Fri Dec 4: Canva Create promo (12:09 PM, no commitment); two Drive presentation shares (Julian Chin 'Untitled presentation' 10:30 AM; Brian's own brianww12@gmail.com share 'Copy of Master's Degree in Ceramics and Glass | by Slidesgo' 10:37 AM) — no dated commitments. No new Classroom assignment notifications; no new teacher emails about homework from Diop, Dromgoole, Beam, or Lieb.",
+    "Delivery: homework.json v42 pushed straight to the shxbainu/rl-planner repo via the GitHub Contents API — no Crosswalk post, per the Nov 30 standing order not to use the card-needing connector route.",
     "Nightly recheck Fri Dec 4, 3:58-4:08 PM EST (browser task, read-only, signed in as Brian.yao@roxburylatin.org via saved Google login; SSO redirected automatically, no password prompt, no blocks). All 8 classes rechecked, all sources incl. Assignment Center Active/Past, December Calendar (List view), linked syllabus Google Docs, French Topics. Assignment Center: 5 Active / 73 Past, total 78 (was 5 / 72, total 77). No new Active items and no item moved from Active to Past — the +1 Past is AWWW 5 (Thu Dec 3, now Graded). 0 Missing, 0 Overdue. No new bulletin posts (latest anywhere still Arts Nov 17). Day letters confirmed (Fri Dec 4 C through Fri Dec 11 C-Special Review Day, late start homeroom 9:00 AM). Mid-year exam schedule unchanged (PDF footer 12/1/2026 12:45:44).",
     "FRENCH ASSIGNMENT 4 PAGE CORRECTED Dec 4: Ex. 1-3 p.152 (D'Accord 1), NOT p.122 — the page number has now changed twice (p.134 Nov 29 4:11 PM read, p.122 Nov 30 read). Check the book in class. The Nov 30 read also listed a Feuille d'exercices with this assignment; tonight's read did not mention one — kept, verify.",
     "FRENCH QUIZ Dec 4 re-verified: still vocabulaire 3B + numéros 3B1 ONLY; aller/futur proche appear NOWHERE on the Unité 3B page (4th consecutive read). Study them anyway until Diop confirms.",
