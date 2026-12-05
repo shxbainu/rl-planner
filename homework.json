@@ -1,8 +1,7 @@
 {
-  "updated_at": "2026-12-04T16:25:00-05:00",
-  "source": "Muse, Blackbaud portal check 2026-12-04 4:08 PM EST + school Gmail check 2026-12-04 4:10 PM EST",
+  "updated_at": "2026-12-05T16:15:00-05:00",
+  "source": "Muse, Blackbaud portal check 2026-12-05 4:09 PM EST + school Gmail check 2026-12-05 4:12 PM EST",
   "days": {
-    "2026-12-04": "C",
     "2026-12-07": "A",
     "2026-12-08": "H",
     "2026-12-09": "F",
@@ -18,6 +17,19 @@
     "2026-12-11": "C-Special Review Day, times differ"
   },
   "notes": [
+    "Nightly recheck Sat Dec 5, 3:58-4:09 PM EST (browser task, read-only, signed in as Brian.yao@roxburylatin.org via saved Google login; SSO redirected automatically, no password prompt, no blocks). Saturday, school off. All 8 classes rechecked, all sources incl. Assignment Center Active/Past, December Calendar (List view), linked syllabus Google Docs, French Topics. Assignment Center: 4 Active / 74 Past, total still 78 (was 5 Active / 73 Past). THE ONLY CHANGE: Linocut Edition of Prints (Arts 9, due Dec 4, 11:00 AM, 40 pts) moved Active to Past, status Completed. No new Active items. 0 Missing, 0 Overdue, 0 due today, 0 due tomorrow, 0 due this week, 4 due next week. No new bulletin posts (latest anywhere still Arts Nov 17). Day letters confirmed (Mon Dec 7 A through Fri Dec 11 C-Special Review Day, late start homeroom 9:00 AM). Mid-year exam schedule unchanged (PDF footer 12/1/2026 12:45:44).",
+    "FRENCH ASSIGNMENT 4 WORKSHEET DROPPED: the Dec 5 read again shows only 'Exercices 1, 2, 3 PG 152 (D'Accord 1)' with Assignment 4 — no Feuille d'exercices listed, second consecutive read (Dec 4, Dec 5). The Nov 30 read had listed a worksheet; dropped now. Page p.152 re-verified a second time.",
+    "EXAM ROOM DISCREPANCY (tonight's read vs verified values): tonight's browser read listed English Mon Dec 14 as P22 and FGC Fri Dec 18 as P20. The verified per-section values from the Dec 2/Dec 3 reads are English P23 (P22 is the Armstrong section's room) and FGC P25 — those stand in this file. The tonight's-read values look like the same section-row misread corrected on Dec 2; flag and re-verify from the PDF if needed.",
+    "LATIN Dec 9: tonight's read again mentioned 'multiple-choice grammar' next to the Dec 9 row. Per the Dec 3 correction it is the header of the Course Expectations section above the row, not a Dec 9 assignment — the Dec 9 row itself is only 'p.286 Ex. B: All'. Title unchanged.",
+    "MSI: Topics now list 'Unit 4: Intro to Arduino' above Unit 3: Catapult Project, Unit 2: Motion, Unit 1: Algebra. Whether Unit 4 is new since Dec 4 could not be determined from the baseline — flag as possibly new. Dec 7 Project Work, Dec 8 Project Due (still NO Assignment Center entry), Dec 9-11 Review, end of MP2.",
+    "HOLIDAY CONCERT: Fri Dec 18, 7:00 PM, Rousmaniere Hall again tonight (same as Dec 4; Dec 3 read said Smith Theater). Show call 6:30 PM Smith Theater; rehearsals JuCho 2:15-3:15, Glee 3:15-4:30, Latonics 4:30-5:45, dinner 5:45 Jarvis Refectory.",
+    "WINSOR SEMI-FORMAL: Sat Dec 5, 7:00-9:00 PM (Gmail invite, George Matthews) does NOT appear on the portal calendar tonight. No email confirms or changes it (no new Winsor message since the Nov 17 invite thread). Event is Gmail-sourced only — verify with the invite, not the portal.",
+    "HEALTH CONFLICT PERSISTS: the Dec 9 F-20 schedule still lists Health & Wellness 9, 10:35-11:20 AM, despite Kuhlmann's Dec 4 email saying there is no Health class Wed Dec 9. Confirm with Ms. Kuhlmann.",
+    "CROSS-VIEW DISCREPANCY (flagged, not a change): the Arts 9 topic page shows Color Remix of Mythical Print (due Dec 2) and Linocut Edition of Prints (due Dec 4) as 'Overdue,' while Assignment Center Past and the calendar both show them 'Completed.'",
+    "School Gmail CHECKED Sat Dec 5, 4:10-4:12 PM EST (browser task, read-only, inbox loaded signed in as brian.yao@roxburylatin.org, no approval needed). 0 new messages since Fri Dec 4, 4:10 PM (search after:2026/12/5 returned 0; newest message is still Jim Ryan Fri Dec 4, 1:10 PM, winter-sport form). No new Google security alert (only the known Mon Nov 16, 8:41 AM 'New sign-in on Mac OS' one). No new Classroom notifications; no new email from Diop, Dromgoole, Beam, Lieb, Kuhlmann, or Reid.",
+    "AWWW: AWWW 6 is Wed Dec 9 (3 days before = Sun Dec 6). No AWWW reminder tonight (Sat Dec 5).",
+    "Glee and Health bulletin boards still blank (twenty-seventh consecutive portal check).",
+    "Delivery: homework.json v43 pushed straight to the shxbainu/rl-planner repo via the GitHub Contents API — no Crosswalk post, per the Nov 30 standing order not to use the card-needing connector route.",
     "School Gmail CHECKED Fri Dec 4, 4:09-4:10 PM EST (browser task, read-only, inbox loaded signed in as brian.yao@roxburylatin.org, no approval needed). 5 new messages since Thu Dec 3, 4:12 PM. No new Google security alert (only the known Mon Nov 16, 8:41 AM 'New sign-in on Mac OS' one).",
     "NEW FROM GMAIL — Mysha Kuhlmann, Fri Dec 4, 10:44 AM, 'Class IV Health Class Announcements': No Health classes next Wed Dec 9 and Fri Dec 11 during H block. Health class ends mid-January: Wednesday sections meet Jan 6 and Jan 13; Friday sections meet Jan 8 and Jan 15. The email does not state which day is Brian's section; the portal schedule has Brian's Health on Wednesdays (F day, 10:10-10:55), so his remaining meetings are Jan 6 and Jan 13 — verify. CONFLICT: the portal's verified Dec 9 F-20 schedule lists Health 10:35-11:20, but this email says no Health class Wed Dec 9 — the email is newer and from the teacher; confirm with Ms. Kuhlmann.",
     "NEW FROM GMAIL — Jim Ryan, Fri Dec 4, 1:10 PM (Google Forms): 'Winter sport? (Yes or No) [ Please respond!]' — form asking 'Are you participating in a winter sport at RL?' No date or deadline stated in the email.",
@@ -135,38 +147,6 @@
   ],
   "assignments": [
     {
-      "assigned": "2026-11-24",
-      "class": "Arts",
-      "details": "11:00 AM, 40 pts; submit an edition of 3 to 5 matching black and white prints of your mythical creature; first seen in the Assignment Center Tue Nov 24. Status Completed in the Assignment Center Fri Dec 4 read (still listed under Active).",
-      "due": "2026-12-04",
-      "title": "Mythical Creature Linocut: Edition of Prints",
-      "type": "project"
-    },
-    {
-      "class": "Forces",
-      "title": "Edpuzzle — SKILL: Speech Hooks",
-      "assigned": "2026-12-01",
-      "due": "2026-12-04",
-      "type": "homework",
-      "details": "3:15 PM, 10 pts (Google Classroom, posted Tue Dec 1, 2:11 PM; found in school Gmail Dec 2). Relates to the Dec 7-8 oral presentations."
-    },
-    {
-      "assigned": "2026-12-03",
-      "class": "French",
-      "details": "Quiz in class on vocabulaire 3B and numéros 3B1 ONLY. Coverage NARROWED Dec 1 read: the Unité 3B page now lists only vocabulaire 3B et les numéros 3B1 — verb aller and futur proche are no longer mentioned there (Nov 30 read listed them). Re-verified Dec 2, Dec 3 and Dec 4 (4th consecutive read): aller/futur proche appear NOWHERE on the Unité 3B page. Study aller/futur proche anyway until Diop confirms.",
-      "due": "2026-12-04",
-      "title": "Quiz: Vocabulaire 3B et numéros 3B1",
-      "type": "quiz"
-    },
-    {
-      "assigned": "2026-12-03",
-      "class": "French",
-      "details": "Étudiez pour le quiz demain sur le vocabulaire 3B et les numéros 3B1; assigned in class Dec 3, due next class. (Nov 30 read also listed verb aller + futur proche; Dec 1 read no longer mentions them on the quiz page.)",
-      "due": "2026-12-04",
-      "title": "Unité 3B Assignment 3 — study for quiz (vocab 3B + numbers 3B1)",
-      "type": "homework"
-    },
-    {
       "assigned": "2026-12-07",
       "class": "English",
       "details": "Odyssey Universe Reading (Dec 7-8); Circe passages: focus on Ch. 1, 14-17, 21, 22 (Beam email Tue Nov 24, 6:14 PM). DATE UNVERIFIED: syllabus shows Writing Clinic Dec 7-8 and no Odyssey reading listed; Unit 2 topic search for 'Universe' found nothing.",
@@ -201,9 +181,9 @@
     {
       "assigned": "2026-12-04",
       "class": "French",
-      "details": "Exercices 1, 2, 3 p.152 (D'Accord 1); Feuille d'exercices; assigned in class Dec 4, due next class. CORRECTED Dec 4 read: the page is p.152 — the page number has now changed twice (p.134 in the Nov 29 4:11 PM read, p.122 in the Nov 30 read), so check the book in class. The Nov 30 read also listed a Feuille d'exercices with this assignment; tonight's read did not mention one — kept, verify.",
+      "details": "Exercices 1, 2, 3 p.152 (D'Accord 1); assigned in class Dec 4, due next class. CORRECTED Dec 4 read: the page is p.152 — the page number has now changed twice (p.134 in the Nov 29 4:11 PM read, p.122 in the Nov 30 read), so check the book in class. NO worksheet is listed with this assignment in the Dec 4 or Dec 5 reads (the Nov 30 read listed a Feuille d'exercices) — worksheet dropped after two consecutive reads without it.",
       "due": "2026-12-07",
-      "title": "Unité 3B Assignment 4 — Ex. 1-3 p.152 + worksheet",
+      "title": "Unité 3B Assignment 4 — Ex. 1-3 p.152",
       "type": "homework"
     },
     {
