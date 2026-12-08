@@ -1,8 +1,7 @@
 {
-  "updated_at": "2026-12-07T16:20:00-05:00",
-  "source": "Muse, Blackbaud portal check 2026-12-07 4:08 PM EST + school Gmail check 2026-12-07 4:08 PM EST",
+  "updated_at": "2026-12-08T16:25:00-05:00",
+  "source": "Muse, Blackbaud portal check 2026-12-08 4:09 PM EST + school Gmail check 2026-12-08 4:09 PM EST",
   "days": {
-    "2026-12-07": "A",
     "2026-12-08": "H",
     "2026-12-09": "F",
     "2026-12-10": "D",
@@ -17,6 +16,17 @@
     "2026-12-11": "C-Special Review Day, times differ"
   },
   "notes": [
+    "Nightly recheck Tue Dec 8, 3:58-4:09 PM EST (browser task, read-only, signed in as Brian.yao@roxburylatin.org via saved Google login; no password prompt, no blocks). All 8 classes rechecked, all sources incl. Assignment Center Active/Past, December Calendar (List view), linked syllabus Google Docs, French Topics. Assignment Center CHANGED: 2 Active / 77 Past, total 79 (was 4 / 74 / 78), 0 Missing, 0 Overdue. Both Active items are Completed and there are NO To Do items left: FGC Oral Presentation 2/2 (Tue Dec 8, 2:00 PM, 100 pts) flipped To Do -> Completed during today, and the Arts Self-Assessment (due Wed Dec 9, 8:30 AM, 50 pts) still shows Completed under Active (submitted Fri Dec 4, 12:20 PM). The two Dec 7 items moved to Past as expected (Latin Test, FGC Oral Presentation 1/2). DISCREPANCY: Past rose by 3 (74->77) while only 2 items moved from Active to Past, so the total is +1 vs. yesterday with no new Active item; a Past search for 'Self-Assessment' returned 0 results, so it is not double-listed. No new bulletin posts anywhere (latest still Arts Nov 17). Day letters confirmed (Tue Dec 8 H through Fri Dec 11 C-Special Review Day, late start homeroom 9:00 AM). Mid-year exam schedule PDF unchanged (footer 12/1/2026 12:45:44).",
+    "AWWW 6 CONFIRMED Wed Dec 9: the English 9 syllabus Google Doc was FOUND tonight ('English 9 1st Semester Syllabus.docx') after the Dec 7 check could not locate it — it runs through Dec 11 and lists 12/9 Wed 'Study for AWWW 6 — AWWW 6' (in red). No AWWW 7 is listed anywhere (AWWW 5 was Dec 3). AWWW 6 is tomorrow, so no 3-day reminder tonight (it triggered Sun Dec 6).",
+    "MSI PROJECT due Wed Dec 9 CONFIRMED again tonight (syllabus Day 27 'Project Due'; Dec 8 Day 26 was Project Work). Still NO Assignment Center entry for the project (MSI 0 Active, 3 Past) — syllabus/Topics only. Confirm the due date with Mr. Lieb.",
+    "NEW FROM GMAIL — MODEL UN WORKSHOP DAY Sun Jan 10: Eric Archerman email Mon Dec 7, 4:29 PM 'Re: Model UN Overnight Conference Process' — first Winsor-RL Model UN Workshop Day, Sunday, January 10th, arrive at Winsor by 9:30 AM, morning programming, lunch served before noon, conclude by 2:00 PM; interest form https://forms.gle/MDe3BCjanXm5T4DJ7. (Thread also notes NAIMUN and NHSMUN rosters finalized; NAIMUN in February.)",
+    "NO NEW SECURITY ALERT: Gmail search for 'Security alert' returns only the Sat Dec 5, 11:42 PM new sign-in on Windows and the Mon Nov 16, 8:41 AM one. The Dec 5 Windows sign-in is STILL UNCONFIRMED whether it was Brian — flag remains open.",
+    "ENGLISH EXAM ROOM P22 CONFIRMED (5th consecutive read): tonight's PDF re-read again lists Mon Dec 14, 8:30-10:45 AM, English 9 — Armstrong P27, Beam P22, Randall P23, Sullivan P11, Sundel P13. Dec 5, Dec 6 nightly, Dec 6 sweep, Dec 7, and Dec 8 all agree on Beam P22. The Dec 2 correction saying P23 does not match the PDF and is now treated as superseded; P22 is settled.",
+    "LATIN Dec 9 CONFIRMED: syllabus doc 'Latin 2-3: 2MP A (26-27)' lists Dec 9 Review Day p.286 Ex. B: All; Dec 10 and Dec 11 blank Review Days; the document ends there — no new rows.",
+    "FRENCH CONFIRMED, no changes: Topics Unité 3B — Dec 7 Révision + Assignment 1 worksheet due next class (Tue Dec 8, today); Dec 8 Révision + Assignment 2 worksheet on 3B2 due next class (Thu Dec 10); Dec 10-11 Révision générale pour le midyear.",
+    "HEALTH CONFLICT PERSISTS: the Dec 9 F-20 schedule STILL lists Health & Wellness 9, 10:35-11:20 AM, despite Kuhlmann's Dec 4 email saying there is no Health class Wed Dec 9. Confirm with Ms. Kuhlmann.",
+    "Glee and Health bulletin boards still blank (thirty-first consecutive portal check).",
+    "Delivery: homework.json v46 pushed straight to the shxbainu/rl-planner repo via the GitHub Contents API — no Crosswalk post, per the Nov 30 standing order not to use the card-needing connector route.",
     "Nightly recheck Mon Dec 7, 4:00-4:08 PM EST (browser task, read-only, signed in as Brian.yao@roxburylatin.org via saved Google login; no password prompt, no blocks). All 8 classes rechecked, all sources incl. Assignment Center Active/Past, December Calendar (List view), linked syllabus Google Docs, French Topics. Assignment Center counts UNCHANGED: 4 Active / 74 Past, total 78, 0 Missing, 0 Overdue. The two Dec 7 items flipped To Do -> Completed during today (Latin Test, FGC Oral Presentation 1/2); the only remaining To Do is FGC Oral Presentation 2/2, Tue Dec 8, 2:00 PM, 100 pts. Arts Self-Assessment (due Wed Dec 9, 8:30 AM, 50 pts) still shows Completed in Active — same display quirk (assigned in the system Mon Dec 7, 7:00 AM; submitted Fri Dec 4, 12:20 PM). No new bulletin posts anywhere (latest still Arts Nov 17). Day letters confirmed (Mon Dec 7 A through Fri Dec 11 C-Special Review Day, late start homeroom 9:00 AM). Mid-year exam schedule PDF unchanged (footer 12/1/2026 12:45:44).",
     "MSI PROJECT DUE DATE CHANGED Tue Dec 8 -> Wed Dec 9: tonight's MSI syllabus read (MP2, Days 25-29) lists Tue Dec 8 Day 26 as Project Work and Wed Dec 9 Day 27 as 'Project Due' (homework: Review). Prior runs listed the project due Tue Dec 8. Confirm the due date with Mr. Lieb. Still no Assignment Center entry for the project (syllabus/Topics only).",
     "NO DEBATE Thu Dec 10: Michael Beam email Mon Dec 7, 9:44 AM 'no Debate this week' — contrary to the printed weekly schedule, there will be no meeting this Thursday in the morning or evening; reconvene in January. This CONTRADICTS the portal calendar, which still lists Debate 7:30-8:15 AM Thu Dec 10 in the Farnham Room. The email is newer and from the teacher; no Debate Thu Dec 10.",
@@ -171,25 +181,9 @@
   ],
   "assignments": [
     {
-      "assigned": "2026-12-08",
-      "class": "Forces",
-      "details": "2:00 PM, 100 pts",
-      "due": "2026-12-08",
-      "title": "Oral Presentation",
-      "type": "project"
-    },
-    {
-      "assigned": "2026-12-07",
-      "class": "French",
-      "details": "Feuille d'exercices (no page number given); assigned in class Dec 7, due next class. Topic renumbers this 'Assignment 1' (likely a teacher copy/paste quirk); same due date/content as the old A5",
-      "due": "2026-12-08",
-      "title": "Unité 3B Assignment 1 (renumbered) — worksheet",
-      "type": "homework"
-    },
-    {
       "assigned": "2026-12-09",
       "class": "Arts",
-      "details": "8:30 AM, 50 pts. SUBMITTED Fri Dec 4, 12:20 PM with the reflection file attached — status Completed in the portal; it moved from To Do to Past in the Dec 6 Assignment Center read (by elimination: tonight's 3 To Do items are only the Latin Test and the 2 FGC Oral Presentations). CORRECTED Dec 3 read: the portal shows 8:30 AM in three places (Assignment Center, Arts topic page, assignment detail page) — the baseline's 3:00 PM was wrong or the time changed; use 8:30 AM.",
+      "details": "8:30 AM, 50 pts. SUBMITTED Fri Dec 4, 12:20 PM with the reflection file attached — status Completed in the portal; it still shows under Active as Completed in the Dec 8 Assignment Center read (display quirk). CORRECTED Dec 3 read: the portal shows 8:30 AM in three places (Assignment Center, Arts topic page, assignment detail page) — the baseline's 3:00 PM was wrong or the time changed; use 8:30 AM.",
       "due": "2026-12-09",
       "title": "Self-Assessment of Linocut Project",
       "type": "project"
@@ -197,7 +191,7 @@
     {
       "assigned": "2026-12-09",
       "class": "English",
-      "details": "Graded assessment; last day of MP2",
+      "details": "Graded assessment; last day of MP2. CONFIRMED Dec 8 from the English 9 syllabus Google Doc ('English 9 1st Semester Syllabus.docx', found tonight after the Dec 7 check could not locate it): 12/9 Wed 'Study for AWWW 6 — AWWW 6' (in red). No AWWW 7 is listed anywhere in the syllabus (AWWW 5 was Dec 3). Syllabus-only item, no Assignment Center entry.",
       "due": "2026-12-09",
       "title": "AWWW 6",
       "type": "quiz"
@@ -213,7 +207,7 @@
     {
       "assigned": "2026-12-08",
       "class": "MSI",
-      "details": "Circuits & Arduino project. CHANGED Dec 7: tonight's MSI syllabus read (MP2, Days 25-29) lists Tue Dec 8 Day 26 as Project Work and Wed Dec 9 Day 27 as 'Project Due' (homework: Review) — prior runs listed the project due Tue Dec 8. Confirm the due date with Mr. Lieb. Still NO Assignment Center entry for the project (syllabus/Topics only).",
+      "details": "Circuits & Arduino project. Due Wed Dec 9 CONFIRMED again Dec 8 (MSI syllabus Day 27 'Project Due'; Dec 8 Day 26 was Project Work). Prior runs listed the project due Tue Dec 8 until the Dec 7 syllabus read moved it to Wed Dec 9 — confirm the due date with Mr. Lieb. Still NO Assignment Center entry for the project (syllabus/Topics only; MSI has 0 Active, 3 Past).",
       "due": "2026-12-09",
       "title": "Project",
       "type": "project"
@@ -229,7 +223,7 @@
     {
       "assigned": "2026-12-01",
       "class": "English",
-      "details": "8:30-10:45 AM, P22 (Beam's section — CONFIRMED Dec 7, 4th consecutive read: Dec 5, Dec 6 nightly, Dec 6 sweep, and Dec 7 PDF reads all list Armstrong P27, Beam P22, Randall P23, Sullivan P11, Sundel P13. The Dec 2 correction saying P23 does not match the PDF and is now treated as superseded; P22 is settled). Mid-year exam schedule published Dec 1, 2026 (portal calendar PDF 'Dec 2026 Exam Schedule.pdf', timestamp Dec 1, 12:45 PM; Bryan Dunn email Nov 30, 9:13 PM). No exam listed for Arts 9, Glee Club, or Health & Wellness 9.",
+      "details": "8:30-10:45 AM, P22 (Beam's section — CONFIRMED Dec 8, 5th consecutive read: Dec 5, Dec 6 nightly, Dec 6 sweep, Dec 7, and Dec 8 PDF reads all list Armstrong P27, Beam P22, Randall P23, Sullivan P11, Sundel P13. The Dec 2 correction saying P23 does not match the PDF and is now treated as superseded; P22 is settled). Mid-year exam schedule published Dec 1, 2026 (portal calendar PDF 'Dec 2026 Exam Schedule.pdf', timestamp Dec 1, 12:45 PM; Bryan Dunn email Nov 30, 9:13 PM). No exam listed for Arts 9, Glee Club, or Health & Wellness 9.",
       "due": "2026-12-14",
       "title": "Mid-Year Exam",
       "type": "test"
