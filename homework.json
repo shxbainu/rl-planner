@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-13T16:15:00-05:00",
- "source": "Muse, Blackbaud portal check 2026-12-13 4:10 PM EST + school Gmail check 2026-12-13 4:00 PM EST",
+ "updated_at": "2026-12-14T16:15:00-05:00",
+ "source": "Muse, Blackbaud portal check 2026-12-14 4:13 PM EST + school Gmail check 2026-12-14 4:07 PM EST",
  "days": {
   "2027-01-05": "H",
   "2027-01-06": "F",
@@ -13,6 +13,10 @@
  },
  "special": {},
  "notes": [
+  "Nightly recheck Mon Dec 14, 3:58-4:14 PM EST (browser task, read-only, signed in via Google/SSO; no password prompt). All 8 classes rechecked: bulletin boards, Topics where a tab exists, syllabus day-plans/linked docs, each class Assignments Active/Future (all 'no assignments to display'), Assignment Center Active/Past (no separate Future toggle; all due buckets 0), December + January Calendar. Assignment Center UNCHANGED: 0 Active / 80 Past, total 80; per-course Past Latin 21, English 29, Arts 9, French 3, FGC 15, MSI 3, Health 0, Glee 0. No new bulletin posts (latest still Arts Nov 17). No assignment due Dec 14-January. NO AWWW 7 (English syllabus ends AWWW #6 Dec 9). Syllabus docs/Topics still end Dec 11; no MP3 material posted anywhere checked. English mid-year exam was today Mon Dec 14 8:30-10:45 AM P22 and is dropped as past in v52.",
+  "EXAM WEEK re-confirmed (exam PDF re-read from Nov 30 Gmail attachment; not found in portal Resources/search tonight): MSI Tue Dec 15 8:30-10:45 AM E23 Lieb; French Wed Dec 16 8:30-10:30 AM Refectory Diop; Latin Thu Dec 17 12:00-2:15 PM J22 Reid; FGC Fri Dec 18 12:00-2:15 PM P25 Dromgoole. Holiday Concert Fri Dec 18 7:00 PM Rousmaniere Hall, Glee rehearsal 3:15-4:30 PM, dinner 5:45 PM, show call 6:30 PM Smith Theater. Winter Break begins Sat Dec 19; Mon Jan 4 no school; Tue Jan 5 H / MP3 begins, Wed Jan 6 F, Thu Jan 7 D, Fri Jan 8 C. Sun Jan 10 MUN Workshop 9:00 AM-1:00 PM at Winsor on portal calendar (earlier email said 9:30 AM-2:00 PM; note time difference), plus Choate Debate 10:00 AM that day.",
+  "GMAIL CHECKED Mon Dec 14: 5 new conversations since Sun Dec 13 4:11 PM, no dated commitment — Jackson Lang Sun Dec 13 9:47 PM English Midyear study suggestion; Beam Classroom Mon Dec 14 11:08 AM returned 'Odysseus and the Cyclops' and 11:25 AM new private comment on it; John/Jackson thread Mon Dec 14 11:27 AM-12:01 PM Catapult engineering notebook link (teacher asked Brian to send it today, Brian sent it, final 12:01 PM 'All set. Thank you. See you tomorrow.' — resolved); Canva promo 4:07 PM. Unread 17. NO NEW SECURITY ALERT in inbox since Dec 13 (known Dec 5 11:42 PM Windows still UNCONFIRMED, and Nov 16).",
+  "Glee and Health bulletin boards still blank (38th consecutive portal check). Latin/FGC/Health show no Topics tab (Latin direct Topics URL blank); French/Arts/Glee/Health have no separate syllabus doc linked. Live planner site at check time showed v51 live (header Sun Dec 13 4:15 PM, 1 exam due each day Dec 14-18). Delivery: homework.json v52 pushed straight to shxbainu/rl-planner repo via GitHub Contents API — no Crosswalk post, per Nov 30 standing order.",
   "Nightly recheck Sun Dec 13, 3:58-4:11 PM EST (browser task, read-only, signed in via Google; no password prompt). All 8 classes rechecked: bulletin boards, Topics, syllabus day-plans/linked docs, Assignment Center Active/Past (future buckets 0; each class Assignments Active/Future none), December + January Calendar, exam schedule PDF re-read. Assignment Center UNCHANGED: 0 Active / 80 Past, total 80; per-course Past Latin 21, English 29, Arts 9, French 3, FGC 15, MSI 3, Health 0, Glee 0; all due buckets 0; Missing 0. No new bulletin posts (latest still Arts Nov 17). No assignment due Dec 13-January. NO AWWW 7 (Past AWWW search 6 total, latest AWWW6 Dec 9 graded). Syllabus docs still end Dec 11 Review Day/end MP2; no MP3 material posted anywhere checked.",
   "EXAM WEEK re-confirmed, FGC END TIME RESOLVED: PDF re-read shows the Friday 12:00-2:30 PM header applies to Classes I & II only; Class III/IV Friday exams are headed 12:00 to 2:15 PM, so FGC Fri Dec 18 is 12:00-2:15 PM, P25 Dromgoole. English Mon Dec 14 8:30-10:45 AM P22 Beam; MSI Tue Dec 15 8:30-10:45 E23 Lieb; French Wed Dec 16 8:30-10:30 Refectory Diop; Latin Thu Dec 17 12:00-2:15 J22 Reid. Holiday Concert Fri Dec 18 7:00 PM Rousmaniere Hall, show call 6:30 PM Smith Theater, rehearsals JuCho 2:15-3:15, Glee 3:15-4:30, Latonics 4:30-5:45, dinner 5:45 (portal Jarvis Room; PDF Refectory). Sun Dec 13 no events; Winter Break begins Dec 19; Jan 4 no school; Jan 5 H / MP3 begins, Jan 6 F, Jan 7 D, Jan 8 C. Jan 10 MUN Workshop 9:00 AM-1:00 PM at Winsor on portal calendar (earlier email said 9:30 AM-2:00 PM; note time difference), plus Choate Parliamentary Debate that day.",
   "GMAIL CHECKED Sun Dec 13: NO new conversations since Sat Dec 12 4:11 PM; inbox 13 unread, newest still Sat Dec 12 3:58 PM. No new dated commitment. NO NEW SECURITY ALERT: only Sat Dec 5 11:42 PM Windows sign-in (still UNCONFIRMED whether it was Brian) and Mon Nov 16 8:41 AM.",
@@ -217,14 +221,6 @@
   "Holiday Concert Fri Dec 18, 7:00 PM, Rousmaniere Hall (Dec calendar tonight; Nov 27 read said Smith Theater - venue has flipped twice, verify closer to the date); SAT Sat Dec 5; ACT Sat Dec 12"
  ],
  "assignments": [
-  {
-   "assigned": "2026-12-01",
-   "class": "English",
-   "details": "8:30-10:45 AM, P22 (Beam's section — CONFIRMED Dec 10, 7th consecutive read: Dec 5, Dec 6 nightly, Dec 6 sweep, Dec 7, Dec 8, Dec 9, and Dec 10 PDF reads all list Armstrong P27, Beam P22, Randall P23, Sullivan P11, Sundel P13. The Dec 2 correction saying P23 does not match the PDF and is now treated as superseded; P22 is settled). Mid-year exam schedule published Dec 1, 2026 (portal calendar PDF 'Dec 2026 Exam Schedule.pdf', timestamp Dec 1, 12:45 PM; Bryan Dunn email Nov 30, 9:13 PM). No exam listed for Arts 9, Glee Club, or Health & Wellness 9.",
-   "due": "2026-12-14",
-   "title": "Mid-Year Exam",
-   "type": "test"
-  },
   {
    "assigned": "2026-12-01",
    "class": "MSI",
