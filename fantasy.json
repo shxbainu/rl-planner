@@ -15,7 +15,7 @@
    "opp": "@ GB",
    "player": "Ollie Gordon II",
    "points": null,
-   "proj": 13.6,
+   "proj": 0.0,
    "slot": "BE",
    "status": "Q",
    "team": "MIA"
@@ -71,14 +71,14 @@
    "team": "IND"
   }
  ],
- "inactives": "Jahmyr Gibbs Q (ankle, est. return Dec 20): limited in Wed walkthrough and Thu practice, maintained activity; ESPN Thu update says trending the right way, Gibbs feels 90-95%, official designation Fri, signs point to playing Sun night @ MIN. Mike Evans: Q tag cleared, active Thu @ LAC (5.8 pts early, SF up 14-7 in 1st at 8:51 PM ET read); Achilles managed with practice restrictions, snap share below 70% last week. Ollie Gordon II improved D to Q (ankle, est. return Dec 20): limited Thu, said he plans to play Sun @ GB, but would be Miami RB2 behind Kaytron Allen if cleared. No other Brian player has a tag. IR slot empty.",
+ "inactives": "Jahmyr Gibbs CLEARED: no injury designation for Sun night @ MIN, practiced in full Wed-Fri after missing Week 14 (low-ankle sprain); ESPN Fri Dec 18 note says usual workload expected, with Isiah Pacheco (ankle) and Sione Vaki (thumb) ruled out behind him. Official Sunday-night inactives not out yet at 11 AM read. Ollie Gordon II still Q (ankle), proj 0.0: ESPN Sun Dec 20, 7:32 AM says not expected to play @ GB despite limited practices; bench only, no starter impact. Mike Evans Q (Achilles, est. return Dec 27): tweaked it Thu @ LAC after scoring 15.6, week-to-week per Fri note, chance to play again in regular season - this is the Week 16 semifinal risk (@ KC Sun Dec 27, 4:25 PM). No other Brian player has a tag; no starter unexpectedly inactive today. IR slot empty.",
  "league": "FFantasy Football",
  "lineup": [
   {
    "kickoff": "2026-12-17T20:15:00-05:00",
    "opp": "@ LAC",
    "player": "Brock Purdy",
-   "points": 8.96,
+   "points": 22.58,
    "proj": 23.0,
    "slot": "QB",
    "status": "",
@@ -89,9 +89,9 @@
    "opp": "@ MIN",
    "player": "Jahmyr Gibbs",
    "points": null,
-   "proj": 22.1,
+   "proj": 22.9,
    "slot": "RB",
-   "status": "Q",
+   "status": "",
    "team": "DET"
   },
   {
@@ -99,7 +99,7 @@
    "opp": "@ WSH",
    "player": "Bijan Robinson",
    "points": null,
-   "proj": 19.4,
+   "proj": 18.9,
    "slot": "RB",
    "status": "",
    "team": "ATL"
@@ -108,17 +108,17 @@
    "kickoff": "2026-12-17T20:15:00-05:00",
    "opp": "@ LAC",
    "player": "Mike Evans",
-   "points": 5.8,
+   "points": 15.6,
    "proj": 14.4,
    "slot": "WR",
-   "status": "",
+   "status": "Q",
    "team": "SF"
   },
   {
    "kickoff": "2026-12-19T20:20:00-05:00",
    "opp": "vs CHI",
    "player": "DJ Moore",
-   "points": null,
+   "points": 29.3,
    "proj": 13.0,
    "slot": "WR",
    "status": "",
@@ -128,7 +128,7 @@
    "kickoff": "2026-12-17T20:15:00-05:00",
    "opp": "@ LAC",
    "player": "George Kittle",
-   "points": 2.8,
+   "points": 13.8,
    "proj": 14.1,
    "slot": "TE",
    "status": "",
@@ -149,7 +149,7 @@
    "opp": "vs DET",
    "player": "Vikings",
    "points": null,
-   "proj": 5.1,
+   "proj": 4.9,
    "slot": "D/ST",
    "status": "",
    "team": "MIN"
@@ -158,7 +158,7 @@
    "kickoff": "2026-12-17T20:15:00-05:00",
    "opp": "vs SF",
    "player": "Cameron Dicker",
-   "points": 1.0,
+   "points": 0.0,
    "proj": 8.6,
    "slot": "K",
    "status": "",
@@ -166,8 +166,8 @@
   }
  ],
  "matchup": {
-  "my_proj": 137.9,
-  "my_score": 18.56,
+  "my_proj": 138.0,
+  "my_score": 81.28,
   "opp_proj": null,
   "opp_score": null,
   "opponent": "BYE - Playoff Round 1 (No. 2 seed, first-round bye)"
@@ -175,39 +175,33 @@
  "moves": [
   {
    "by": "Claude",
-   "kind": "waiver",
-   "text": "Muse's RB-cover idea, made specific: check waivers for Isiah Pacheco (DET RB) and drop Fernando Mendoza to make room",
-   "why": "ESPN injuries (Dec 14-15): Gibbs is Q (ankle) with an 'early plan' to return this week, Sione Vaki is in concussion protocol, and Pacheco is Active after 15 carries for 57 yards in Week 14 with Gibbs out. In the Week 16 semifinal Detroit plays last (Mon Dec 28, 8:15 PM ET vs NYG), so if Gibbs is a late scratch every other bench RB will already be locked; a Lion is the only live swap. Ollie Gordon II is still Doubtful (ankle). Mendoza is the lowest-projected of three bench QBs (14.4) behind a healthy Purdy. I can't see the free-agent pool, so confirm Pacheco is available; waiver order is 11 of 12."
-  },
-  {
-   "by": "Claude",
    "kind": "start/sit",
    "text": "Set the semifinal lineup before Christmas afternoon: DJ Moore (BUF @ DEN) and Jonah Coleman (DEN vs BUF) lock Fri Dec 25 at 4:30 PM ET",
-   "why": "ESPN's Week 16 schedule is spread over five days: Thu Dec 24 8:15 PM (HOU @ PHI), three Christmas games, two Saturday games (incl. Vikings D/ST vs WSH, Sat 8 PM), Sunday, and Mon Dec 28 (Gibbs @ DET vs NYG). No team is on bye. Purdy, Evans and Kittle play Sun 4:25 PM at KC, so their Q tags can wait until Sunday, but Moore and Coleman can't."
-  },
-  {
-   "by": "Muse",
-   "kind": "start/sit",
-   "text": "Hold Gibbs in the lineup and check Friday's final designation - limited Wed/Thu but trending toward playing Sun @ MIN",
-   "why": "Bye week, so Week 15 points do not decide anything; what matters is semifinal health. ESPN Thu: Gibbs limited both days, feels 90-95%, official call Fri. Evans already cleared his Q tag and is active Thu, which removes the other big question."
+   "why": "ESPN's Week 16 schedule is spread over five days: Thu Dec 24 8:15 PM (HOU @ PHI), three Christmas games, two Saturday games (incl. Vikings D/ST vs WSH, Sat 8 PM), Sunday, and Mon Dec 28 (Gibbs vs NYG). Purdy, Evans and Kittle play Sun 4:25 PM at KC, so their calls can wait until Sunday, but Moore and Coleman can't."
   },
   {
    "by": "Muse",
    "kind": "waiver",
-   "text": "RB cover is still thin - best verified available RB Thu was Raheim Sanders (CLE, 12.5 proj); consider dropping a bench QB (Mendoza) for him if Pacheco is not available",
-   "why": "Gordon improved D to Q and plans to play, but would be Miami's RB2; bench still carries three QBs. Pacheco was not among available RBs seen Thu night, waiver order is 10 of 12, and no claim was made - recommend-only."
+   "text": "WR cover is now the priority: consider a free-agent/waiver WR add this week (drop a bench QB or the 2nd kicker) instead of relying only on Jordyn Tyson if Evans sits",
+   "why": "Evans is Q (Achilles, est. return Dec 27, the @ KC semifinal game itself) and Tyson (vs ARI Sun Dec 27, 1 PM) is the only bench WR. Bench still carries three QBs (Young, Mendoza, Richardson) plus McPherson behind Dicker. Recommend-only, no claim made; waiver order 10 of 12."
+  },
+  {
+   "by": "Muse",
+   "kind": "waiver",
+   "text": "Pacheco cover idea is dead for now (he is a free agent but Out, proj 0.0); if adding RB cover, best verified available Sun were Josh Williams (TB, 9.5), Bam Knight (ARI, 9.3), Kaytron Allen (MIA, 9.3) and Jaylen Wright (MIA, 8.1)",
+   "why": "Gibbs is cleared with no designation, but his Week 16 game is Mon Dec 28 vs NYG, the last game of the week, so a late setback leaves no swap. Gordon is Q and not expected to play today, so he cannot be counted as cover; Allen/Wright benefit directly from his absence. Raheim Sanders was added by CPU Team on Dec 18, so he is gone. Recommend-only."
   },
   {
    "by": "Muse",
    "kind": "start/sit",
-   "text": "No Week 15 change needed on the bye - recheck D/ST (Vikings 5.1 vs 49ers 8.9 this week) and Moore/Coleman Christmas locks when setting the semifinal lineup",
-   "why": "Thu live scoring (starters 18.56) is informational only on the bye; semifinal matchups are not set until Round 1 finishes."
+   "text": "Week 16 D/ST: start Vikings (vs WSH, Sat Dec 26, 8:00 PM) over 49ers (@ KC, Sun Dec 27, 4:25 PM), and decide by Saturday night",
+   "why": "Matchup strongly favors Minnesota at home vs Washington over San Francisco at Kansas City. Vikings play a day earlier, so this cannot wait for Sunday news. No Week 15 change needed on the bye: starters already at 81.28 (Moore 29.3, Purdy 22.58, Evans 15.6, Kittle 13.8, Dicker 0.0) with Gibbs, Bijan, Coleman and Vikings still to play today."
   }
  ],
  "record": "9-5-0",
- "source": "Muse, live ESPN read-only check Thu Dec 17, 2026, 8:47-8:51 PM EST; no league changes made. GitHub repo push to shxbainu/rl-planner fantasy.json (Claude moves carried over); Crosswalk post skipped - custom connector key dead since Nov 25, built-in CLI needs approval cards (same fallback as Dec 15).",
+ "source": "Muse, live ESPN read-only check Sun Dec 20, 2026, 10:56-11:00 AM EST; no league changes made. Pushed to shxbainu/rl-planner fantasy.json (Claude Christmas-lock move carried over; Claude's Pacheco move superseded Sun - Pacheco is Out). Crosswalk post skipped - custom connector key dead since Nov 25, built-in CLI needs approval cards (same fallback as Dec 15 and Dec 17).",
  "team": "2016 Golden State Warriors",
- "trades": "Week 15 Playoff Round 1 bye: Brian No. 2 (9-5-0, 2nd of 12, xz-2), PF 1794.58, PA 1604.24, streak L1; starters proj 137.9, score 18.56 live Thu night (Purdy 8.96, Evans 5.8, Kittle 2.8, Dicker 1.0; bench 49ers D/ST 8.0). Other bye: No. 1 William's Wild Team (10-4-0). Round 1: No. 5 Commissssshhhhhhh vs No. 4 patel; No. 6 tkum vs No. 3 What's Fay (both 0.0-0.0 at read). No Brian transactions since Dec 10, no pending moves/claims/trades; waiver order 10 of 12. League Dec 16: CPU Team 1 added Chiefs D/ST, dropped Raiders D/ST; The Matter Daddy added Jalen Coker and Chris Rodriguez Jr., dropped Marvin Mims Jr. and Jaylen Wright, then dropped Rodriguez. Free-agent RBs seen Thu: Raheim Sanders (CLE, proj 12.5), Austin Ekeler (7.8), Emanuel Wilson (7.6); Isiah Pacheco was not among the available RBs seen.",
- "updated_at": "2026-12-17T20:51:00-05:00",
+ "trades": "Week 15 Playoff Round 1 bye: Brian No. 2 (9-5-0, 2nd of 12, xz), PF 1794.58, PA 1604.24, streak L1; starters proj 138.0, score 81.28 Sun 11 AM (finals: Moore 29.3, Purdy 22.58, Evans 15.6, Kittle 13.8, Dicker 0.0; bench 49ers D/ST 8.0). Semifinal opponent not set: Brian faces winner of No. 6 tkum (17.5, proj 110.4) vs No. 3 What's Fay (0.0, proj 134.9). Other Round 1: No. 5 Commissssshhhhhh 40.24 (proj 136.7) vs No. 4 patel -1.0 (proj 120.5); No. 1 William also on bye, 18.5 so far. No Brian transactions or pending moves/claims/trades; waiver order 10 of 12. League since Thu: Commissssshhhhhh added Cade Otton, dropped Chase McLaughlin (Dec 19); CPU Team added Raheim Sanders, dropped Tre Tucker (Dec 18).",
+ "updated_at": "2026-12-20T11:00:00-05:00",
  "week": 15
 }
