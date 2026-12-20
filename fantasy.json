@@ -17,7 +17,7 @@
    "points": null,
    "proj": 0.0,
    "slot": "BE",
-   "status": "Q",
+   "status": "O",
    "team": "MIA"
   },
   {
@@ -71,7 +71,7 @@
    "team": "IND"
   }
  ],
- "inactives": "Jahmyr Gibbs CLEARED: no injury designation for Sun night @ MIN, practiced in full Wed-Fri after missing Week 14 (low-ankle sprain); ESPN Fri Dec 18 note says usual workload expected, with Isiah Pacheco (ankle) and Sione Vaki (thumb) ruled out behind him. Official Sunday-night inactives not out yet at 11 AM read. Ollie Gordon II still Q (ankle), proj 0.0: ESPN Sun Dec 20, 7:32 AM says not expected to play @ GB despite limited practices; bench only, no starter impact. Mike Evans Q (Achilles, est. return Dec 27): tweaked it Thu @ LAC after scoring 15.6, week-to-week per Fri note, chance to play again in regular season - this is the Week 16 semifinal risk (@ KC Sun Dec 27, 4:25 PM). No other Brian player has a tag; no starter unexpectedly inactive today. IR slot empty.",
+ "inactives": "Jahmyr Gibbs CLEARED: no injury designation for Sun night @ MIN, practiced in full Wed-Fri after missing Week 14 (low-ankle sprain); ESPN Fri Dec 18 note says usual workload expected, with Isiah Pacheco (ankle) and Sione Vaki (thumb) ruled out behind him. Official Sunday-night inactives not out yet at 11 AM read. Ollie Gordon II OUT (ankle, ESPN injuries Sun Dec 20, est. return Dec 27), proj 0.0: ESPN Sun Dec 20, 7:32 AM says not expected to play @ GB despite limited practices; bench only, no starter impact. Mike Evans Q (Achilles, est. return Dec 27): tweaked it Thu @ LAC after scoring 15.6, week-to-week per Fri note, chance to play again in regular season - this is the Week 16 semifinal risk (@ KC Sun Dec 27, 4:25 PM). No other Brian player has a tag; no starter unexpectedly inactive today. IR slot empty.",
  "league": "FFantasy Football",
  "lineup": [
   {
@@ -175,9 +175,21 @@
  "moves": [
   {
    "by": "Claude",
+   "kind": "waiver",
+   "text": "If you add WR cover for Evans, pick a WR who plays Sun Dec 27 at 4:05 PM or later (LV, TEN, KC, JAX, DAL, NYG or DET), not just any WR; Tyson can't stand in for a late Evans scratch",
+   "why": "ESPN injuries: Evans is Q (left Achilles, est. return Dec 27); Shanahan said Fri it 'doesn't seem as bad' as his earlier Achilles issue. SF plays @ KC Sun 4:25 PM, so inactives come out about 2:55 PM. Tyson (NO vs ARI) and every other 1 PM WR will already be locked by then. A WR from the 4:05 (TEN @ LV), 4:25 (SF @ KC), Sunday-night (JAX @ DAL) or Monday (NYG @ DET) games keeps a live swap. Otherwise you have to decide on Evans vs Tyson before 1 PM. I can't see the free-agent pool, so check waivers."
+  },
+  {
+   "by": "Claude",
+   "kind": "waiver",
+   "text": "I partly disagree with Muse's RB list: Josh Williams, Bam Knight and Kaytron Allen all play Sun 1 PM, so none of them can replace Gibbs if he's scratched Monday night. WR cover matters more",
+   "why": "ESPN: Gibbs has no designation after full practices, and he plays last in Week 16 (Mon Dec 28, 8:15 PM vs NYG). Behind him, Pacheco (ankle) and Vaki (concussion) are both Out with est. return Dec 28, so no Lion is a clean handcuff yet. Gordon II is now Out (ankle, est. return Dec 27), so he's no cover either. Use the open roster spot on the Evans problem first."
+  },
+  {
+   "by": "Claude",
    "kind": "start/sit",
-   "text": "Set the semifinal lineup before Christmas afternoon: DJ Moore (BUF @ DEN) and Jonah Coleman (DEN vs BUF) lock Fri Dec 25 at 4:30 PM ET",
-   "why": "ESPN's Week 16 schedule is spread over five days: Thu Dec 24 8:15 PM (HOU @ PHI), three Christmas games, two Saturday games (incl. Vikings D/ST vs WSH, Sat 8 PM), Sunday, and Mon Dec 28 (Gibbs vs NYG). Purdy, Evans and Kittle play Sun 4:25 PM at KC, so their calls can wait until Sunday, but Moore and Coleman can't."
+   "text": "Set most of the semifinal lineup by Christmas: Moore and Coleman (BUF @ DEN) lock Fri Dec 25 at 4:30 PM ET, and the Vikings D/ST (vs WSH) locks Sat Dec 26 at 8 PM",
+   "why": "ESPN's Week 16 schedule: Thu Dec 24 HOU @ PHI, three Christmas games, Sat CIN @ IND (4:30) and WSH @ MIN (8:00), Sunday, and Mon NYG @ DET. No byes. Only Bijan (vs TB, Sun 1 PM), the SF trio (Sun 4:25) and Gibbs (Mon) can still change after Saturday."
   },
   {
    "by": "Muse",
