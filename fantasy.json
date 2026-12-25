@@ -22,13 +22,13 @@
   },
   {
    "kickoff": "2026-12-27T13:00:00-05:00",
-   "opp": "vs ARI",
-   "player": "Jordyn Tyson",
+   "opp": "@ NO",
+   "player": "Harrison Wallace III",
    "points": null,
-   "proj": 8.1,
+   "proj": 10.2,
    "slot": "BE",
    "status": "",
-   "team": "NO"
+   "team": "ARI"
   },
   {
    "kickoff": "2026-12-27T16:05:00-05:00",
@@ -71,7 +71,7 @@
    "team": "IND"
   }
  ],
- "inactives": "Mike Evans still Q (Achilles): latest ESPN note Dec 18/19, may miss more time / not yet cleared, est. return around Dec 27 (@ KC Sun 4:25 PM); no newer practice confirmation at Tue read - main semifinal risk, proj 12.4. NEW: Bijan Robinson Q (proj 18.6 vs TB Sun 1 PM); expanded ESPN news showed no clear practice/expected-to-play resolution - monitor Wed-Fri practice reports. Jahmyr Gibbs no tag, cleared, proj 26.5 Mon vs NYG. Ollie Gordon II Q (ankle), proj 13.3 vs LAC Sun 1 PM, was inactive Sun vs GB, no expected-to-play confirmation. No other starter tags. IR empty. Waivers had NOT processed yet Tue evening: available players still WA (Wed), waiver order 11 of 12 (resets weekly to inverse standings, no FAAB).",
+ "inactives": "Thu practice reports (ESPN, Dec 24): Bijan Robinson Q (ankle) DNP Wed AND Thu - improving but a legitimate chance he misses Sun vs TB (1 PM ET), proj 18.6; Mike Evans Q (Achilles) DNP Wed AND Thu - ESPN outlook casts serious doubt on Sun @ KC (4:25 PM ET), Fri practice report should clarify, proj 12.4; Ollie Gordon II Q (ankle) limited Wed and Thu, hopeful for Sun vs LAC (1 PM ET) but likely carries Q / game-time decision unless full Fri, proj 13.3; Jahmyr Gibbs healthy, no tag, proj 26.5 Mon vs NYG. No other starter tags. IR empty. Thu night HOU @ PHI had no Brian or What's Fay starter, score still 0.0-0.0, proj unchanged 131.8 vs 136.4. Waiver order now 8 of 12. Only healthy bench WR cover is Harrison Wallace III (10.2, @ NO Sun 1 PM ET, locks before Evans news); no healthy bench RB.",
  "league": "FFantasy Football",
  "lineup": [
   {
@@ -193,33 +193,33 @@
   },
   {
    "by": "Muse",
-   "kind": "waiver",
-   "text": "Claim Xavier Restrepo (proj 11.1, @ LV Sun 4:05 PM, 0.9% rostered, WA Wed) tonight as the Evans cover - drop a bench QB (Young 15.1 or Richardson 17.6) or Dicker",
-   "why": "He is the top available WR and, crucially, plays Sun 4:05 PM, so he stays swappable until just before Evans' 4:25 PM kickoff - exactly Claude's late-cover criterion. Tyson (8.1, Sun 1 PM) locks hours before Evans news. Next WRs (Ted Hurst 10.3, Harrison Wallace 10.2, Mack Hollins 9.5) all lock Sun 1 PM. Waivers process Wed, order 11 of 12, but Restrepo at 0.9% rostered should clear. Recommend-only, no claim made."
-  },
-  {
-   "by": "Muse",
    "kind": "start/sit",
-   "text": "QB is a real call this week: Fernando Mendoza (vs TEN Sun 4:05 PM, proj 21.2) out-projects Brock Purdy (@ KC Sun 4:25 PM, proj 19.2) by 2.0 - decide by Sunday afternoon, both lock late",
-   "why": "Brian is projected -4.6 (131.8 vs 136.4), so the extra 2.0 matters, and Mendoza has the softer matchup at home vs TEN. Counterpoint: Purdy is the steadier floor and stacks with Evans/Kittle @ KC. No Christmas lock on either QB, so this can wait for Evans news. Recommend-only."
+   "text": "Before the Fri 4:30 PM ET lock, move Jonah Coleman from FLEX to RB and Bijan Robinson from RB to FLEX",
+   "why": "Bijan DNP Wed and Thu (ankle) with a legitimate chance to miss Sunday, and Coleman locks Friday. With Bijan in the FLEX, a Sunday scratch can be covered by Wallace (WR), Gordon (RB) or a free-agent add; with Bijan stuck in an RB slot, only an RB can replace him and the only bench RB is Gordon, who is Q himself. Same starters, same projection, strictly more Sunday options. Recommend-only, no change made."
   },
   {
    "by": "Muse",
    "kind": "waiver",
-   "text": "Bijan Robinson Q is the new worry: in-house cover is Ollie Gordon II (Q, 13.3, Sun 1 PM, same window as Bijan) - if using a second claim, Josh Williams (TB, 8.2 @ ATL Sun 1 PM) or Jawhar Jordan (HOU, 8.2 @ PHI Thu) are the top available RBs",
-   "why": "Gordon was inactive Sunday and is still Q, so he cannot be counted on. Pacheco is available but Q with proj 2.0 Mon - poor Gibbs cover as shown. WR cover for Evans still outranks RB cover for the first claim; only spend a second roster spot if Bijan misses practice Wed/Thu. Recommend-only, no claim made."
+   "text": "Add Xavier Restrepo (TEN, proj 11.1, @ LV Sun 4:05 PM ET) now - he is a free agent, no waiver wait - drop a bench QB (Young 15.1 / Richardson 17.6) or Dicker",
+   "why": "Evans DNP Wed and Thu (Achilles) and ESPN casts serious doubt on Sunday @ KC 4:25 PM ET. Restrepo is the top available WR and plays 4:05 PM ET, so he stays swappable until Evans inactives (~2:55 PM ET); Wallace (10.2) locks at 1 PM ET, hours before Evans news. This is exactly the late-cover spot flagged Tuesday and it is still open. Recommend-only, no add made."
+  },
+  {
+   "by": "Muse",
+   "kind": "waiver",
+   "text": "Add Brian Robinson Jr. (ATL, proj 5.4, vs TB Sun 1 PM ET, free agent) as Bijan insurance - drop the 49ers D/ST (5.2, not starting over the Vikings) or a second bench QB",
+   "why": "Bijan has missed two straight practices; Robinson Jr. is the named contingency and his 5.4 projection assumes Bijan plays, so he is the one add whose value spikes if Bijan is ruled out Sunday morning. Josh Williams (TB, 8.2 @ ATL Sun 1 PM ET) is the higher-floor alternative in the same game, but capped if Bijan sits. Gordon (Q, limited all week) cannot be the only cover. Recommend-only, no add made."
   },
   {
    "by": "Muse",
    "kind": "start/sit",
-   "text": "Locks: Moore + Coleman Fri Dec 25 4:30 PM, McPherson Sat 4:30 PM, Vikings D/ST Sat 8 PM - set those before Christmas; Vikings (7.1 vs WSH) over 49ers (5.2 @ KC), Saints D/ST (7.9) is the only better waiver D/ST and not worth the claim spot",
-   "why": "McPherson is already starting over Dicker (8.3 Sun) - near-identical projections, but McPherson locks Saturday so there is no Sunday swap back if he is a late scratch; Dicker is the safer hold if that worries you. Everything else (Bijan, Evans, Purdy/Mendoza, Gibbs Mon) can wait until Sunday/Monday news."
+   "text": "QB still leans Mendoza (vs TEN Sun 4:05 PM ET, proj 21.2) over Purdy (@ KC Sun 4:25 PM ET, proj 19.2) - decide Sunday, and set Moore/Coleman before Fri 4:30 PM ET",
+   "why": "Brian is projected -4.6, so Mendoza's +2.0 and softer home matchup matter; Purdy is the steadier floor and stacks with Kittle (and Evans if he plays). Both lock late Sunday so there is no rush. Vikings D/ST (7.1 vs WSH Sat 8 PM ET) stays over every available D/ST (best 7.0). Recommend-only."
   }
  ],
  "record": "9-5-0",
- "source": "Muse, live ESPN read-only check Tue Dec 22, 2026, 6:47-6:52 PM EST; no league changes made. Pushed to shxbainu/rl-planner fantasy.json (Claude moves carried over from repo copy). Crosswalk post skipped - custom connector key dead since Nov 25, built-in CLI needs approval cards (same fallback as Dec 15, 17 and 20).",
+ "source": "Muse, live ESPN read-only check Thu Dec 24, 2026, 8:47-8:54 PM MST; no league changes made. Pushed to shxbainu/rl-planner fantasy.json (Claude moves carried over from repo copy). Crosswalk post skipped - custom connector key dead since Nov 25, built-in CLI needs approval cards (same fallback as Dec 15, 17, 20 and 22).",
  "team": "2016 Golden State Warriors",
- "trades": "Week 16 Playoff Round 2 semifinal: Brian No. 2 (9-5-0, PF 1794.58, PA 1604.24) vs No. 3 What's Fay (Dominic Bober, 9-5-0), proj 131.8 vs 136.4 (Brian -4.6), both 0.0, 9 yet to play each. What's Fay beat tkum 174.56-61.72 in Round 1. Other semifinal: No. 5 Commissssshhhhhhh (9-5-0, proj 125.9) vs No. 1 William's Wild Team (10-4-0, proj 109.7). No transactions by anyone dated Dec 20-22, no pending Brian claim/trade visible; roster same 16 players as Sunday, only slot change McPherson now starting K over Dicker. Waiver order 11 of 12.",
- "updated_at": "2026-12-22T18:52:00-05:00",
+ "trades": "Week 16 Playoff Round 2 semifinal: Brian No. 2 (9-5-0) vs No. 3 What's Fay (Dominic Bober, 9-5-0 per Tue read), proj 131.8 vs 136.4 (Brian -4.6), both 0.0, 9 yet to play each; Thu HOU @ PHI touched neither starting lineup. Brian's only move since Tue: Wed Dec 23 8:48 PM added Harrison Wallace III, dropped Jordyn Tyson; Xavier Restrepo was NOT added and is still a free agent. No Brian waiver claim processed Wed, no pending claim visible, no trades in the league Wed-Thu. Waiver order 8 of 12. Locks: Moore + Coleman Fri Dec 25 4:30 PM ET, McPherson Sat 4:30 PM ET, Vikings D/ST Sat 8:00 PM ET.",
+ "updated_at": "2026-12-24T22:54:00-05:00",
  "week": 16
 }
